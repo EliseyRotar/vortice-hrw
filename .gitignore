@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+_site/
+.DS_Store
+
+# dati locali del pannello (programmi, storico, contatore filtro)
+scripts/vortice_dashboard/data/
+
+# materiale grezzo che non si pubblica: APK e manuali del produttore, catture di rete,
+# registrazioni della telecamera, esportazioni di chat
+research/
+captures/
+logs/
+*.apk
+*.pcap
+*.pcapng
+*.etl
