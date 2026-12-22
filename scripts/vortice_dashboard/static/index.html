@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Vortice HRW 30 · Recuperatore</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Cpath d='M7 12h12l-3-3M25 20H13l3 3' stroke='%2349c6ff' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+<script>
+  // tema e lingua prima del primo disegno, niente lampo bianco
+  (function () {
+    var th = localStorage.getItem("vx-theme") || "auto";
+    var dark = th === "dark" || (th === "auto" && !matchMedia("(prefers-color-scheme: light)").matches);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    document.documentElement.lang = localStorage.getItem("vx-lang") || "it";
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#overview" data-i18n="skip">Vai al contenuto</a>
+
+<div class="app">
+  <aside class="rail" aria-label="Sezioni">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" class="brand-bg"/><path d="M7 12h12l-3-3M25 20H13l3 3" class="brand-mark"/></svg>
+      <div class="brand-txt"><b>Vortice</b><span>HRW 30</span></div>
+    </div>
+    <nav class="nav">
+      <a href="#overview" data-sec="overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zm10 7h6v-9h-6zM4 20h6v-4H4zm10-16v4h6V4z"/></svg><span data-i18n="nav_overview">Panoramica</span></a>
+      <a href="#auto" data-sec="auto"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span data-i18n="nav_auto">Automazioni</span></a>
+      <a href="#history" data-sec="history"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg><span data-i18n="nav_history">Storico</span></a>
+      <a href="#camera" data-sec="camera"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg><span data-i18n="nav_camera">Telecamera</span></a>
+      <a href="#network" data-sec="network"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7l-5 9M13 7l5 9M7.5 18h9"/></svg><span data-i18n="nav_network">Rete</span></a>
+      <a href="#manual" data-sec="manual"><svg viewBox="0 0 24 24"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 9h6M9 13h6"/></svg><span data-i18n="nav_manual">Manuale</span></a>
+    </nav>
+    <button class="kbd-hint" id="openPalette" type="button"><span data-i18n="palette_open">Comandi</span><kbd>Ctrl K</kbd></button>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <div class="title">
+        <h1 data-i18n="title">Recuperatore di calore</h1>
+        <p>VORT HRW 30 MONO EVO HCS WiFi <span class="dim">12443</span></p>
+      </div>
+      <div class="top-tools">
+        <div class="status" id="status" role="status"><i class="dot"></i><span id="statusText">…</span><span class="dim" id="statusSub"></span></div>
+        <div class="seg small" id="langSeg" role="radiogroup" aria-label="Lingua / Language / Язык">
+          <button type="button" data-lang="it" role="radio">IT</button>
+          <button type="button" data-lang="en" role="radio">EN</button>
+          <button type="button" data-lang="ru" role="radio">RU</button>
+        </div>
+        <button class="icon-btn" id="themeBtn" type="button" data-i18n-aria="theme_toggle" aria-label="Tema">
+          <svg viewBox="0 0 24 24" class="i-moon"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg viewBox="0 0 24 24" class="i-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="banner" id="banner" hidden></div>
+
+    <!-- ================================================= overview -->
+    <section id="overview" class="sec" aria-labelledby="h-overview">
+      <h2 id="h-overview" class="vh" data-i18n="nav_overview">Panoramica</h2>
+
+      <div class="hero card">
+        <div class="flow-wrap">
+          <canvas id="flow" aria-hidden="true"></canvas>
+          <span class="side side-l" data-i18n="room">Stanza</span>
+          <span class="side side-r" data-i18n="outside">Esterno</span>
+          <div class="flow-cap">
+            <b id="flowTitle">…</b>
+            <span id="flowText"></span>
+          </div>
+        </div>
+        <div class="gauge-wrap">
+          <svg class="gauge" id="gauge" viewBox="0 0 220 220" aria-hidden="true"></svg>
+          <div class="gauge-read">
+            <div class="big"><span id="speedNum">–</span><small>/5</small></div>
+            <div class="gname" id="speedName">&nbsp;</div>
+            <div class="gflow" id="speedFlow">&nbsp;</div>
+          </div>
+          <div class="src" id="speedSrc"><i></i><span></span></div>
+        </div>
+      </div>
+
+      <div class="speedbar card" role="radiogroup" data-i18n-aria="speed" aria-label="Velocità" id="speedBar"></div>
+      <p class="src-note" id="speedNote"></p>
+
+      <div class="row-2">
+        <div class="card">
+          <header class="ch"><h3 data-i18n="mode">Modalità</h3><span class="tag ok" data-i18n="verified_panel">Verificata sul pannello</span></header>
+          <div class="modes" id="modes" role="radiogroup" data-i18n-aria="mode" aria-label="Modalità"></div>
+          <p class="note" id="modeNote"></p>
+        </div>
+        <div class="card twin-card">
+          <header class="ch"><h3 data-i18n="twin">Pannello</h3><span class="tag na" id="twinTag"></span></header>
+          <div class="twin" id="twin" aria-hidden="true">
+            <div class="twin-face">
+              <div class="twin-col" id="twinModes"><i></i><i></i><i></i></div>
+              <div class="twin-logo">V</div>
+              <div class="twin-col" id="twinSpeeds"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <p class="note" data-i18n="twin_note">Copia dei LED del pannello. Come sul vero, si spengono 60 s dopo l'ultimo cambio.</p>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi card"><span class="kl" data-i18n="kpi_air">Aria ricambiata oggi</span><b id="kAir">–</b><span class="ks" data-i18n="kpi_air_sub">stima da velocità e tempo</span></div>
+        <div class="kpi card"><span class="kl" data-i18n="filter">Filtro</span><b id="kFilter">–</b><span class="ks" id="kFilterSub"></span></div>
+        <div class="kpi card"><span class="kl" data-i18n="kpi_cmds">Comandi oggi</span><b id="kCmds">–</b><span class="ks" id="kCmdsSub"></span></div>
+        <div class="kpi card"><span class="kl" data-i18n="kpi_link">Collegamento</span><b id="kLink">–</b><span class="ks" id="kLinkSub"></span></div>
+      </div>
+
+      <div class="card">
+        <header class="ch"><h3 data-i18n="activity">Attività</h3></header>
+        <ol class="log" id="log"></ol>
+      </div>
+    </section>
+
+    <!-- ================================================= automations -->
+    <section id="auto" class="sec" aria-labelledby="h-auto">
+      <header class="sh"><h2 id="h-auto" data-i18n="nav_auto">Automazioni</h2><p data-i18n="auto_intro">Il recuperatore via rete capisce solo velocità e modalità. Timer, programmi e scene li fa questo server, e funzionano finché resta acceso.</p></header>
+
+      <div class="row-2">
+        <div class="card">
+          <header class="ch"><h3 data-i18n="boost">Boost a tempo</h3></header>
+          <p class="note" data-i18n="boost_desc">Porta la velocità al massimo per un po', poi torna da sola a quella di prima.</p>
+          <div id="boostIdle">
+            <div class="field-row">
+              <label class="field"><span data-i18n="boost_speed">Velocità del boost</span>
+                <select id="boostSpeed"><option value="5">5</option><option value="4">4</option><option value="3">3</option></select></label>
+            </div>
+            <div class="btn-row" id="boostBtns">
+              <button class="btn" data-min="10" type="button">10 min</button>
+              <button class="btn" data-min="15" type="button">15 min</button>
+              <button class="btn" data-min="30" type="button">30 min</button>
+              <button class="btn" data-min="60" type="button">60 min</button>
+            </div>
+          </div>
+          <div id="boostActive" class="boost-active" hidden>
+            <svg viewBox="0 0 120 120" class="ring"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="boostRing"/></svg>
+            <div class="boost-read"><b id="boostLeft">–</b><span id="boostText"></span></div>
+            <button class="btn ghost" id="boostCancel" type="button" data-i18n="boost_cancel">Ferma il boost</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <header class="ch"><h3 data-i18n="filter">Filtro</h3></header>
+          <div class="filter">
+            <svg viewBox="0 0 120 120" class="ring"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="filterRing"/></svg>
+            <div class="filter-read"><b id="filterPct">–</b><span id="filterText"></span></div>
+          </div>
+          <p class="note" data-i18n="filter_desc">Il contatore del recuperatore non si legge via rete: qui si contano i giorni da quando segni il cambio.</p>
+          <div class="field-row">
+            <label class="field"><span data-i18n="filter_interval">Avviso dopo (giorni)</span>
+              <select id="filterInterval"><option value="90">90</option><option value="180">180</option><option value="365">365</option></select></label>
+            <button class="btn" id="filterReset" type="button" data-i18n="filter_reset">Ho cambiato il filtro</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <header class="ch"><h3 data-i18n="scenes">Scene</h3><span class="dim small" data-i18n="scenes_desc">Velocità e modalità insieme, con un tocco.</span></header>
+        <div class="scenes" id="scenes"></div>
+        <form class="inline-form" id="sceneForm">
+          <label class="field grow"><span data-i18n="name">Nome</span><input id="sceneName" maxlength="30" required></label>
+          <label class="field"><span data-i18n="speed">Velocità</span><select id="sceneSpeed"></select></label>
+          <label class="field"><span data-i18n="mode">Modalità</span><select id="sceneMode"></select></label>
+          <button class="btn" type="submit" data-i18n="scene_add">Salva scena</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <header class="ch"><h3 data-i18n="schedules">Programmi settimanali</h3><span class="dim small" id="nextRun"></span></header>
+        <ul class="sched" id="sched"></ul>
+        <form class="inline-form" id="schedForm">
+          <label class="field"><span data-i18n="time">Ora</span><input type="time" id="schedTime" value="07:00" required></label>
+          <fieldset class="field days"><legend data-i18n="days">Giorni</legend><div class="day-chips" id="schedDays"></div></fieldset>
+          <label class="field"><span data-i18n="speed">Velocità</span><select id="schedSpeed"></select></label>
+          <label class="field"><span data-i18n="mode">Modalità</span><select id="schedMode"></select></label>
+          <label class="field grow"><span data-i18n="label_opt">Nome (facoltativo)</span><input id="schedLabel" maxlength="40"></label>
+          <button class="btn" type="submit" data-i18n="sched_add">Aggiungi programma</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================================================= history -->
+    <section id="history" class="sec" aria-labelledby="h-history">
+      <header class="sh"><h2 id="h-history" data-i18n="nav_history">Storico</h2>
+        <div class="seg small" id="histSeg" role="radiogroup">
+          <button type="button" data-h="6" role="radio">6 h</button>
+          <button type="button" data-h="24" role="radio">24 h</button>
+          <button type="button" data-h="168" role="radio" data-i18n="days7">7 giorni</button>
+        </div>
+      </header>
+      <div class="card">
+        <div class="chart-wrap"><canvas id="chart"></canvas><div class="tip" id="chartTip" hidden></div></div>
+        <div class="legend" id="legend"></div>
+        <p class="note" id="histEmpty" hidden data-i18n="hist_empty">Ancora nessun dato in questo periodo. Lo storico parte da quando il server è acceso.</p>
+      </div>
+      <div class="card">
+        <header class="ch"><h3 data-i18n="changes">Cambi</h3></header>
+        <ol class="log" id="histList"></ol>
+      </div>
+    </section>
+
+    <!-- ================================================= camera -->
+    <section id="camera" class="sec" aria-labelledby="h-camera">
+      <header class="sh"><h2 id="h-camera" data-i18n="nav_camera">Telecamera</h2><span class="tag na" id="camTag"></span></header>
+      <div class="card cam-card">
+        <div class="cam" id="cam">
+          <img id="camImg" alt="" data-i18n-alt="cam_alt">
+          <p class="cam-off" id="camOff" data-i18n="cam_off">Avvia il server con --camera-window o --rtsp per vedere il pannello qui.</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn ghost" id="camFull" type="button" data-i18n="fullscreen">Schermo intero</button>
+          <button class="btn ghost" id="camShot" type="button" data-i18n="snapshot">Salva foto</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= network -->
+    <section id="network" class="sec" aria-labelledby="h-network">
+      <header class="sh"><h2 id="h-network" data-i18n="nav_network">Rete mesh</h2></header>
+      <div class="row-2">
+        <div class="card">
+          <svg class="topo" id="topo" viewBox="0 0 400 260" role="img" data-i18n-aria="topo_aria" aria-label="Nodi della rete"></svg>
+          <div class="legend"><span><i class="lg me"></i><span data-i18n="topo_me">questo server</span></span><span><i class="lg dev"></i><span data-i18n="topo_dev">recuperatore</span></span><span><i class="lg oth"></i><span data-i18n="topo_other">altri nodi</span></span></div>
+        </div>
+        <div class="card">
+          <dl class="kv" id="kv"></dl>
+          <fieldset class="payload">
+            <legend data-i18n="payload">Formato comando</legend>
+            <label><input type="radio" name="payload" value="literal"> <span data-i18n="payload_lit">verificato (\r letterale)</span></label>
+            <label><input type="radio" name="payload" value="cr"> <span data-i18n="payload_cr">CR vero, non verificato</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <div class="card">
+        <header class="ch"><h3 data-i18n="console">Traffico mesh</h3>
+          <div class="ch-tools">
+            <div class="seg small" id="conSeg"><button type="button" data-f="all" data-i18n="con_all">Tutto</button><button type="button" data-f="app" data-i18n="con_app">Solo comandi</button></div>
+            <button class="btn ghost small" id="conPause" type="button" data-i18n="pause">Pausa</button>
+          </div>
+        </header>
+        <div class="console" id="console" role="log" aria-live="off"></div>
+      </div>
+    </section>
+
+    <!-- ================================================= manual -->
+    <section id="manual" class="sec" aria-labelledby="h-manual">
+      <header class="sh"><h2 id="h-manual" data-i18n="nav_manual">Manuale</h2></header>
+      <div class="row-2">
+        <div class="card">
+          <header class="ch"><h3 data-i18n="local_only">Solo dal pannello o dal telecomando</h3></header>
+          <p class="note" data-i18n="local_only_desc">Via WiFi passano solo velocità e modalità. Queste funzioni si usano sull'unità.</p>
+          <ul class="ref" id="localOnly"></ul>
+        </div>
+        <div class="card">
+          <header class="ch"><h3 data-i18n="sequences">Sequenze di programmazione</h3></header>
+          <p class="note" data-i18n="seq_desc">Premi insieme V, M e F finché si accende il LED 5, poi i tasti in ordine, poi il tasto finale entro 20 s.</p>
+          <ul class="seqs" id="seqs"></ul>
+          <p class="note" data-i18n="keys_legend">V velocità, M modalità, F funzione.</p>
+        </div>
+      </div>
+      <div class="card">
+        <header class="ch"><h3 data-i18n="params">Parametri</h3></header>
+        <ul class="ref" id="params"></ul>
+      </div>
+    </section>
+
+    <footer class="foot"><span data-i18n="foot">Controllo locale via painlessMesh, nessun cloud.</span></footer>
+  </div>
+</div>
+
+<nav class="tabbar" aria-label="Sezioni">
+  <a href="#overview" data-sec="overview" data-i18n-aria="nav_overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zm10 7h6v-9h-6zM4 20h6v-4H4zm10-16v4h6V4z"/></svg></a>
+  <a href="#auto" data-sec="auto" data-i18n-aria="nav_auto"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></a>
+  <a href="#history" data-sec="history" data-i18n-aria="nav_history"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg></a>
+  <a href="#camera" data-sec="camera" data-i18n-aria="nav_camera"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></a>
+  <a href="#network" data-sec="network" data-i18n-aria="nav_network"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7l-5 9M13 7l5 9M7.5 18h9"/></svg></a>
+  <a href="#manual" data-sec="manual" data-i18n-aria="nav_manual"><svg viewBox="0 0 24 24"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 9h6M9 13h6"/></svg></a>
+</nav>
+
+<dialog class="dlg" id="confirmDlg">
+  <form method="dialog">
+    <p id="confirmText"></p>
+    <div class="btn-row end">
+      <button class="btn ghost" value="no" data-i18n="cancel">Annulla</button>
+      <button class="btn" value="yes" data-i18n="confirm">Conferma</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="dlg palette" id="palette">
+  <input id="palInput" autocomplete="off" data-i18n-ph="palette_ph" placeholder="Cerca un comando">
+  <ul id="palList" role="listbox"></ul>
+</dialog>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="/static/i18n.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
