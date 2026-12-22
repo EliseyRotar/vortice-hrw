@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vortice HRW",
+        "description": "Connect to the Vortice HRW mesh network (10.77.99.1:5555).",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "node_id": "Node ID (decimal)",
+          "payload_format": "Command terminator (literal_backslash_r = verified)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  }
+}
