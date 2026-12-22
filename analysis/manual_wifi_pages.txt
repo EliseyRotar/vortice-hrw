@@ -1,0 +1,1541 @@
+===== PAGE 17 =====
+ITALIANO
+18
+Per impostare la macchina come Master di rete “WiFi Mesh”:
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZIONE.
+• Premere in sequenza i pulsanti MODALITÀ - MODALITÀ - VELOCITÀ - VELOCITÀ - FUNZIONE – FUNZIONE.
+• Premere il tasto MODALITÀ entro 20 secondi.
+• Lampeggeranno brevemente tutti i LED VELOCITÀ da 1 a 5 ad indicare l’avvenuto impostazione della 
+macchina come Master.
+• Se non si preme il tasto MODALITÀ entro 20 secondi, la macchina tornerà al funzionamento normale senza 
+apportare nessuna modifica alle impostazioni.
+	a Nota: in una specifica rete solo un’unità deve essere impostata come MASTER. Le altre unità 
+devono essere impostate come SLAVE.
+Per impostare la macchina come Slave di rete “WiFi Mesh”:
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZIONE.
+• Premere in sequenza i pulsanti MODALITÀ - MODALITÀ - VELOCITÀ - VELOCITÀ - FUNZIONE – FUNZIONE.
+• Premere il tasto VELOCITÀ entro 20 secondi.
+• Lampeggeranno brevemente tutti i LED VELOCITÀ da 1 a 5 ad indicare l’avvenuto impostazione della 
+macchina come Slave.
+• Se non si preme il tasto VELOCITÀ entro 20 secondi, la macchina tornerà al funzionamento normale senza 
+apportare nessuna modifica alle impostazioni.
+Per impostare la macchina come “Unità Pari”:
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZIONE.
+• Premere in sequenza i pulsanti VELOCITÀ - VELOCITÀ - FUNZIONE – FUNZIONE - MODALITÀ - MODALITÀ.
+• Premere il tasto VELOCITÀ entro 20 secondi.
+• Lampeggeranno brevemente tutti i LED VELOCITÀ da 1 a 5 ad indicare l’avvenuto impostazione della 
+macchina come unità di numero pari.
+• Se non si preme il tasto VELOCITÀ entro 20 secondi, la macchina tornerà al funzionamento normale senza 
+apportare nessuna modifica alle impostazioni.
+Per impostare la macchina come “Unità Dispari”:
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZIONE.
+• Premere in sequenza i pulsanti VELOCITÀ - VELOCITÀ - FUNZIONE – FUNZIONE - MODALITÀ - MODALITÀ.
+• Premere il tasto FUNZIONE entro 20 secondi.
+• Lampeggeranno brevemente tutti i LED VELOCITÀ da 1 a 5 ad indicare l’avvenuto impostazione della 
+macchina come unità di numero dispari.
+• Se non si preme il tasto FUNZIONE entro 20 secondi, la macchina tornerà al funzionamento normale senza 
+apportare nessuna modifica alle impostazioni.
+9.1  WiFi Mesh
+Il modulo WiFi crea una rete wifi mesh per sincronizzare le unità. La rete mesh è identificata da un particolare 
+SSID (Service Set Identifier), che sarà generico di default durante l’installazione e diventerà univoco per ogni 
+specifica rete a fine installazione.
+Per settare il SSID (Service Set Identifier) della rete WiFi mesh:
+	a Da impostazione di fabbrica le macchine sono impostate come SLAVE, è necessario quindi 
+impostare un’unità come MASTER premendo in sequenza i pulsanti MODALITÀ - MODALITÀ 
+-VELOCITÀ - VELOCITÀ - FUNZIONE – FUNZIONE e poi il tasto MODALITÀ.
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZ
+
+===== PAGE 18 =====
+ITALIANO
+19
+	a Nota: Il passaggio dal SSID di rete di default “VORTICE_HRW” a un SSID di rete univoco è 
+obbligatorio al fine di evitare interferenze tra diversi apparecchi appartenenti a reti diverse (ad 
+esempio nel caso di due appartamenti indipendenti separati da un muro, ecc… ).
+	a Nota: per visualizzare i nomi delle reti assegnate è necessario avere a portata di mano uno 
+smartphone o un dispositivo per rilevare la rete.
+	a ATTENZIONE
+ - Per impostare il SSID nel caso di due reti installate (ad esempio due reti su due piani diversi) è 
+necessario:
+1. spegnere le unità che non fanno parte della rete sulla quale si vuole intervenire (ad esempio quelle 
+del piano superiore se vogliamo impostare la rete al piano inferiore) per evitare che assumano lo 
+stesso SSID.
+2. Assegnare quindi dall’unità MASTER l’identificativo di rete univoco (SSID) premendo in sequenza 
+i pulsanti MODALITÀ - MODALITÀ - VELOCITÀ - VELOCITÀ - MODALITÀ – MODALITÀ e poi il 
+tasto VELOCITÀ.
+3. Per impostare un’altra rete (nell’esempio il piano superiore), non è necessario spegnere le unità 
+dell’altra rete impostata dal momento che queste ultime hanno già un SSID univoco.
+Per resettare il SSID della rete WiFi mesh (globale / tutte le unità della rete):
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZIONE.
+• Premere in sequenza i pulsanti MODALITÀ - VELOCITÀ - FUNZIONE - MODALITÀ - VELOCITÀ - FUNZIONE.
+• Premere il tasto MODALITÀ entro 20 secondi.
+• Lampeggeranno brevemente tutti i LED velocità da 1 a 5 ad indicare l’esecuzione del comando:
+- reimpostato il SSID = VORTICE_HRW (default ) PER TUTTE LE UNITÀ DELLA RETE.
+• Se non si preme il tasto MODALITÀ entro 20 secondi, si accenderanno per 1 secondi senza lampeggiare tutti 
+i LED velocità da 1 a 5 ad indicare che la macchina tornerà al funzionamento normale senza aver resettato 
+il SSID della rete.
+Per resettare il SSID della rete WiFi mesh (locale / singola unità della rete):
+• Premere contemporaneamente i pulsanti VELOCITÀ - MODALITÀ - FUNZIONE sull’unità impostata come 
+SLAVE.
+• Premere in sequenza i pulsanti MODALITÀ - MODALITÀ - VELOCITÀ - VELOCITÀ - MODALITÀ – MODALITÀ.
+• Premere il tasto VELOCITÀ entro 20 secondi.
+• Lampeggeranno brevemente tutti i LED velocità da 1 a 5 ad indicare che è stato reimpostato SSID = 
+VORTICE_HRW (default) SOLO PER L’UNITÀ SINGOLA.
+• Se non si preme il tasto VELOCITÀ entro 20 secondi, si accenderanno per 1 secondo senza lampeggiare tutti 
+i LED velocità da 1 a 5 ad indicare che la macchina tornerà al funzionamento normale senza aver resettato 
+il SSID della rete.
+MAC Address e SSID
+Il MAC Address viene assegnato dal fabbricante del modulo WiFi stesso ed è univoco.
+Si utilizzano le ultime 4 cifre esadecimali del MAC Address (UAA = Unique Address Assignment) dell’unità 
+master per generare l’SSID univoco della rete:
+VOR_XXXXXXXX (ad es. VOR_34F5E4E7)
+Ogni cifra è composta da due caratteri hex che vanno da 0 a 255 (0x00-0xFF).
+L’SSID di default è invece VORTICE_HRW con passw
+
+===== PAGE 19 =====
+ITALIANO
+20
+rete premendo in sequenza i pulsanti MODALITÀ - MODALITÀ - VELOCITÀ - VELOCITÀ - FUNZIONE – 
+FUNZIONE e poi il tasto MODALITÀ.
+5. Assegnare infine dall’unità MASTER l’identificativo di rete univoco (SSID) premendo in sequenza i pulsanti 
+MODALITÀ - MODALITÀ - VELOCITÀ - VELOCITÀ - MODALITÀ – MODALITÀ e poi il tasto VELOCITÀ.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA ESEMPIO 1 ESEMPIO 2
+LED RECUPERO / 
+AUTO NIGHT
+PARI PARI
+PIANO 1
+PIANO 2
+DISPARI DISPARI PARI DISPARI
+PARI DISPARI
+LED ESTRAZIONE / 
+AUTO COMFORT
+LED IMMISSIONE / 
+AUTO HR%
+PULSANTE 
+MODALITÀ
+PULSANTE 
+FUNZIONE
+PULSANTE 
+VELOCITÀ
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Remote I/O
+Tramite contatti puliti sull’ ingresso remoto 1 è possibile comandare a distanza l’apparecchio connesso. Se 
+l’ingresso remoto è attivo, la tastiera a bordo macchina è disabilitata.
+9.2.1 Ingresso remoto 1:
+• Con contatto in ingresso 1 chiuso tutte le ventole connesse lavorano in estrazione alla massima velocità.
+• Se non sono trascorsi 20 secondi dall’ultima pressione di un tasto:
+• Si accende il LED ESTRAZIONE bianco.
+• Si accendono i LED 1,2,3,4,5 bianchi.
+
+===== PAGE 43 =====
+ENGLISH
+44
+• Press in sequence the following buttons: MODE - MODE - SPEED - SPEED - FUNCTION - FUNCTION.
+• Press the Mode button within 20 sec.
+• All speed LEDs from 1 to 5 will blink briefly to indicate that the device has been set as master unit.
+• If you do not press the MODE button within 20 sec, the device will return to normal operation without making 
+any changes to the settings.
+	a Note: only one unit must be set as MASTER in a specific network . The other units must be set 
+as SLAVE
+To set the device as “WiFi Mesh” Slave:
+• Press simultaneously the SPEED - MODE - FUNCTION buttons.
+• Press in sequence the following buttons: MODE - MODE - SPEED - SPEED - FUNCTION - FUNCTION.
+• Press the SPEED button within 20 sec.
+• All speed LEDs from 1 to 5 will blink briefly to indicate that the device has been set as Slave.
+• If the SPEED button is not pressed within 20 sec, the device will return to normal operation without making 
+any changes to the settings.
+To set the device as “Even Unit”:
+• Press simultaneously the SPEED - MODE - FUNCTION buttons.
+• Press in sequence the buttons SPEED - SPEED - FUNCTION - FUNCTION - MODE - MODE.
+• Press the SPEED button within 20 sec.
+• All speed LEDs from 1 to 5 will blink briefly to indicate that the device has been set as an even numbered unit.
+• If the SPEED button is not pressed within 20 sec, the device will return to normal operation without making 
+any changes to the settings.
+To set the device as an “Odd Unit”:
+• Press simultaneously the SPEED - MODE - FUNCTION buttons.
+• Press in sequence the buttons SPEED - SPEED - FUNCTION - FUNCTION - MODE - MODE.
+• Press the FUNCTION key within 20 sec.
+• All speed LEDs from 1 to 5 will blink briefly to indicate that the device has been set as an odd-numbered unit.
+• If the Function button is not pressed within 20 sec, the device will return to normal operation without making 
+any changes to the settings.
+9.1  WiFi Mesh
+The WiFi module creates a mesh wifi network to synchronize the units. The mesh network is identified by a 
+particular SSID (Service Set Identifier), which will be generic by default during installation and will become 
+unique for each particular network once installation is completed.
+To set the SSID (Service Set Identifier) of the WiFi mesh network:
+	a The machines are set as SLAVE by factory default. You must therefore set a unit as MASTER 
+by pressing the MODE - MODE - SPEED- SPEED - FUNCTION – FUNCTION buttons in sequence 
+and then the MODE button.
+• Press the SPEED - MODE - FUNCTION buttons on the MASTER unit at the same time.
+• Press the MODE - MODE - SPEED - SPEED - MODE - MODE buttons in sequence.
+• Press the SPEED button within 20 sec.
+• All speed  LEDs from 1 through 5 will briefly blink to indicate that SSID = VOR_XXXXXXXX has been set on 
+EACH SINGLE UNIT IN THE NETWORK.
+• If the SPEED button is not pressed within 20 seconds, all SPEED LEDs  from 1 to 5 will light up for 1 second 
+without blinking to indicate that the appliance will return
+
+===== PAGE 44 =====
+ENGLISH
+45
+	a ATTENTION
+ - To set the SSID in the case of two installed networks (for example two networks on two different 
+floors) follow these steps:
+1. Switch off the units that are not part of the network on which you want to operate (for example 
+those on the upper floor if you want to set the network on the lower floor) to prevent them not to be 
+assigned the same SSID.
+2. Then, from the MASTER unit, assign the unique network identifier (SSID) by pressing the MODE 
+- MODE - SPEED - SPEED - MODE – MODE buttons in sequence and then the SPEED button.
+3. To set up another network (the upper floor in the example), you do not need to turn off the units of 
+the other set up network as they already have a unique SSID.
+To reset the mesh WiFi network (global / all network units) SSID:
+• Press simultaneously the SPEED - MODE - FUNCTION buttons.
+• Press the MODE - SPEED - FUNCTION - MODE - SPEED- FUNCTION buttons in sequence.
+• Press the Mode button within 20 sec.
+• All the speed LEDs from 1 to 5 will flash briefly to indicate execution of the command:
+Reset the SSID = VORTICE_HRW (default) FOR ALL UNITS ON THE NETWORK.
+• If the MODE button is not pressed within 20 seconds, all speed LEDs 1 to 5 will light up for 1 second without 
+flashing, indicating that the machine will return to normal operation without resetting the network SSID.
+To reset the WiFi mesh network (local / single unit on the network) SSID:
+• Press the SPEED - MODE - FUNCTION buttons set as SLAVE at the same time.
+• Press the MODE - MODE - SPEED - SPEED - MODE - MODE buttons in sequence.
+• Press the SPEED button within 20 sec.
+• All the SPEED LEDs from 1 to 5 will blink briefly to indicate that SSID = VORTICE_HRW (default) has been 
+reset FOR THE SINGLE UNIT ONLY.
+• If the SPEED button is not pressed within 20 seconds, all SPEED LEDs  from 1 to 5 will light up for 1 second 
+without blinking to indicate that the appliance will return to normal operation without resetting the network 
+SSID.
+MAC Address and SSID
+The MAC Address is assigned by the manufacturer of the WiFi module itself and it is unique.
+The last 4 hexadecimal digits of the MAC Address (UAA = Unique Address Assignment) of the master unit are 
+used to generate the unique SSID of the network:
+VOR_XXXXXXXX (e.g. VOR_34F5E4E7)
+Each digit consists of two hex characters ranging from 0 to 255 (0x00-0xFF).
+The default SSID is instead VORTICE_HRW with default password = “12345678” which cannot be changed.
+Adding one or more new units to an existing mesh network
+1. Go into programming mode by pressing simultaneously the SPEED - MODE - FUNCTION buttons.
+2. From any unit of this network, reset all the network identifiers (SSID) of each unit in the existing network by 
+pressing the MODE - SPEED - FUNCTION - MODE - SPEED - FUNCTION buttons in sequence and then 
+the MODE button.
+3. Or, if there are units with unknown SSIDs or which are different from the network SSID, set each unit to 
+SLAVE mode by pressing the MODE - MODE - SPEED - SPE
+
+===== PAGE 45 =====
+ENGLISH
+46
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA EXAMPLE 1 EXAMPLE 2
+EVEN EVEN
+FLOOR 1
+FLOOR 2
+ODD ODD EVEN ODD
+EVEN ODD
+LED EXTRACTION/
+AUTO COMFORT
+LED INTAKE / AUTO 
+HR%
+MODE 
+BUTTON
+FUNCTION 
+BUTTON
+SPEED 
+BUTTON
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Remote I/O
+The connected device can be remotely controlled via clean contacts on remote input 1. If the remote input is 
+active, the keyboard on the machine is disabled.
+9.2.1 Remote input  1:
+• With input contact 1 closed, all the connected fans work in extraction at maximum speed.
+• If 20 seconds since the last key press have not elapsed:
+• The white EXTRACTION LED lights up.
+• The white 1,2,3,4,5 LEDs light up.
+LED RECOVERY /
+AUTO NIGHT
+
+===== PAGE 70 =====
+FRANÇAIS
+71
+• Appuyer sur la touche VITESSE dans les 20 sec.
+• Toutes les LEDs vitesse de 1 à 5 clignoteront rapidement pour indiquer qu’a été imposé un SSID = VOR_
+XXXXXXXX sur CHAQUE UNITÉ.
+• Si l’on n’appuie pas sur la touche VITESSE sous les 20 secondes, toutes les LEDs vitesse de 1 à 5 s’allumeront 
+pendant 1 seconde sans clignoter pour indiquer que la machine reviendra au fonctionnement normal sans 
+avoir restauré le SSID du réseau.
+	a Remarque : Le passage du SSID de réseau par défaut « VORTICE_HRW » à un SSID de réseau 
+univoque est obligatoire afin d’éviter des interférences entre différents appareils appartenant à 
+des réseaux différents (par exemple, dans le cas de deux appartements indépendants séparés 
+par un mur, etc.).
+	a Remarque : pour visualiser les noms des réseaux attribués, il faut avoir à portée de main un 
+smartphone ou un dispositif pour détecter le réseau.
+	a ATTENTION
+ - Pour régler le SSID dans le cas de deux réseaux installés (par exemple, deux réseaux sur deux 
+plans différents), il faut :
+1. éteindre les unités qui ne font pas partie du réseau sur lequel il est possible d’intervenir (par 
+exemple celles du plan supérieur si l’on veut régler le réseau au plan inférieur) pour évier qu’elles 
+prennent le même SSID.
+2. Attribuer donc depuis l’unité MAÎTRE l’identifiant de réseau univoque (SSID) en appuyant en 
+séquence sur les boutons MODALITÉ - MODALITÉ - VITESSE - VITESSE - MODALITÉ - 
+MODALITÉ puis sur la touche VITESSE.
+3. Pour régler un autre réseau (dans l’exemple le plan supérieur), il n’est pas nécessaire d’éteindre les 
+unités de l’autre réseau réglé du moment que ces dernières ont déjà un SSID univoque.
+Pour restaurer le SSID du réseau WiFi mesh (global/toutes les unités du réseau) :
+• Appuyer simultanément sur les boutons VITESSE - MODALITÉ - FONCTION.
+• Appuyer sur ces boutons en suivant cette séquence MODALITÉ - VITESSE - FONCTION - MODALITÉ - 
+VITESSE - FONCTION.
+• Appuyer sur la touche MODALITÉ dans les 20 sec.
+• Toutes les LEDs vitesse de 1 à 5 clignoteront brièvement pour indiquer l’exécution de la commande :
+régler le SSID = VORTICE_HRW (par défaut ) POUR TOUTES LES UNITÉS DU RÉSEAU.
+• Si l’on n’appuie pas sur la touche MODALITÉ sous les 20 secondes, toutes les LEDs vitesse de 1 à 5 
+s’allumeront pendant 1 seconde sans clignoter pour indiquer que la machine reviendra au fonctionnement 
+normal sans avoir restauré le SSID du réseau.
+Pour restaurer le SSID du réseau WiFi mesh (local/chaque unité du réseau) :
+• Appuyer simultanément sur les boutons VITESSE - MODALITÉ - FONCTION sur l’unité réglée comme 
+ESCLAVE.
+• Appuyer sur ces boutons en suivant cette séquence VITESSE - VITESSE - FONCTION - FONCTION - 
+MODALITÉ - MODALITÉ.
+• Appuyer sur la touche VITESSE dans les 20 sec.
+• Toutes les LEDs vitesse de 1 à 5 clignoteront rapidement pour indiquer qu’a été imposé un SSID = VORTICE_
+HRW (par défaut) UNIQUEMENT POUR UNE SIMPLE UNITÉ.
+• Si l’on n’appuie pas sur la touche VITESSE sous les 20 secondes, toutes les 
+
+===== PAGE 71 =====
+FRANÇAIS
+72
+- FONCTION.
+2. Depuis une unité de n’importe quel réseau, restaurer tous les identifiants de réseau (SSID) de chaque unité 
+du réseau préexistant en appuyant en séquence sur les boutons MODALITÉ - VITESSE - FONCTION - 
+MODALITÉ - VITESSE - FONCTION puis sur la touche MODALITÉ.
+3. Ou bien, en cas de la présence d’unités avec SSID inconnu ou différent de celui de réseau, mettre en modalité 
+ESCLAVE chaque unité en appuyant en séquence sur les boutons MODALITÉ - MODALITÉ - VITESSE - 
+VITESSE - fonction - fonction puis sur la touche VITESSE, puis sur chaque unité, régler l’identifiant par 
+défaut (SSID) en appuyant en séquence sur les boutons MODALITÉ - MODALITÉ - VITESSE - VITESSE 
+- MODALITÉ - MODALITÉ puis sur la touche VITESSE.
+4. Si aucune unité MAÎTRE n’a été encore définie, il faut régler comme MAÎTRE une unité de réseau en 
+appuyant en séquence sur les boutons MODALITÉ - MODALITÉ - VITESSE - VITESSE - FONCTION - 
+FONCTION puis sur la touche MODALITÉ.
+5. Attribuer enfin depuis l’unité MAÎTRE l’identifiant de réseau univoque (SSID) en appuyant en séquence sur 
+les boutons MODALITÉ - MODALITÉ - VITESSE - VITESSE - MODALITÉ - MODALITÉ puis sur la touche 
+VITESSE.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA EXEMPLE 1 EXEMPLE 2
+PAIRES PAIRES
+ÉTAGE 1
+ÉTAGE 2
+IMPAIRES IMPAIRES PAIRES IMPAIRES
+PAIRES IMPAIRES
+LED EXTRACTION / 
+AUTO COMFORT
+LED INTRODUCTION / 
+AUTO HR%
+BOUTON 
+MODALITÉ
+BOUTON 
+FONCTION
+BOUTON 
+VITESSE
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Commande à distance I/O
+Il est possible de commander à distance l’appareil connecté au moyen de contacts secs sur l’entrée à distance 
+1. Si l’entrée à distance est activée, le clavier intégré à la machine est désactivé.
+9.2.1 Entrée à distance 1:
+• Avec le contact d’entrée 1 fermé, tous les ventilateurs connectés fonctionnent en extraction à vitesse maximale.
+• Si 20 sec ne se sont pas écoulées depuis la dernière pression d’une touche:
+• La LED EXTRACTION blanche s’allume.
+• Les LEDS 1,2,3,4,5 blanches s’allument.
+LED RÉCUPÉRATION /
+AUTO NIGHT
+
+===== PAGE 96 =====
+DEUTSCH
+97
+• Nacheinander die Tasten MODUS - MODUS - GESCHWINDIGKEIT - GESCHWINDIGKEIT - MODUS - 
+MODUS drücken.
+• Die Taste GESCHWINDIGKEIT innerhalb von 20 s drücken.
+• Für kurze Zeit werden alle LED Geschwindigkeit von 1 bis 5 blinken, um anzuzeigen, dass der SSID = VOR_
+XXXXXXXX auf JEDE EINZELNE EINHEIT eingestellt ist.
+• Se non si preme il tasto VELOCITÀ entro 20 secondi, si accenderanno per 1 secondo senza lampeggiare tutti 
+i LED velocità da 1 a 5 ad indicare che la macchina tornerà al funzionamento normale senza aver resettato 
+il SSID della rete.
+	a Hinweis: Der Übergang vom SSID des Standardnetzwerks „VORTICE_HRW“ zu einem 
+eindeutigen Netzwerk-SSID ist zwingend erforderlich, um Interferenzen zwischen verschiedenen 
+Geräten, die zu unterschiedlichen Netzwerken gehören, zu vermeiden (z. B. im Fall von zwei 
+unabhängigen Wohnungen, die durch eine Wand getrennt sind, usw.).
+	a Hinweis: um die Namen der zugewiesenen Netzwerke anzuzeigen, muss ein Smartphone oder 
+eine Gerät zur Netzwerkerfassung vorhanden sein.
+	a ACHTUNG
+ - Zur Einstellung des SSID im Fall von zwei installierten Netzen (z. B. zwei Netzen auf zwei 
+unterschiedlichen Etagen) muss/müssen:
+1. die Einheiten ausgeschaltet werden, die nicht zu dem Netzwerk gehören, in das eingegriffen werden 
+soll (z.B. jene Einheiten der oberen Etage, wenn das Netzwerk in der unteren Etage eingerichtet 
+werden soll), um zu vermeiden, dass beide denselben SSID annehmen.
+2. Dann von der MASTER-Einheit die Kennung des eindeutigen Netzes (SSID) zuweisen, indem 
+nacheinander die Tasten MODUS - MODUS - GESCHWINDIGKEIT - GESCHWINDIGKEIT - 
+MODUS - MODUS und dann die Taste GESCHWINDIGKEIT gedrückt werden.
+3. Um eine anderes Netz einzustellen (beispielsweise die obere Etage), müssen die Einheiten des 
+anderen Netzes nicht ausgeschaltet werden, wenn diese bereits einen eindeutigen SSID besitzen.
+Um den SSID des WiFi-Meshnetzwerks (global / alle Einheiten des Netzwerks) rückzustellen:
+• Die Tasten GESCHWINDIGKEIT - MODUS - FUNKTION gleichzeitig drücken.
+• Nacheinander die Tasten MODUS - GESCHWINDIGKEIT - FUNKTION - MODUS - GESCHWINDIGKEIT - 
+FUNKTION drücken.
+• Die Taste MODUS innerhalb von 20 s drücken.
+• Es blinken kurzzeitig alle LED Geschwindigkeit von 1 bis 5, um die Ausführung des Befehls anzuzeigen.
+Rückstellung des SSID = VORTICE_HRW (Standard) FÜR ALLE EINHEITEN IM NETZWERK.
+• Wenn die Taste MODUS nicht innerhalb von 20 Sekunden gedrückt wird, erleuchten für 1 Sekunde ohne zu 
+blinken alle LED Geschwindigkeit von 1 bis 5, um anzuzeigen, dass das Gerät wieder in den Normalbetrieb 
+zurückkehrt, ohne die SSID des Netzwerks rückgestellt zu haben.
+Um den SSID des WiFi-Meshnetzwerks (lokal / einzelne Einheit des Netzwerks) rückzustellen:
+• Die Tasten GESCHWINDIGKEIT - MODUS - FUNKTION gleichzeitig an der als SLAVE eingestellten Einheit 
+drücken.
+• Nacheinander die Tasten MODUS - MODUS - GESCHWINDIGKEIT - GESCHWINDIGKEIT - MODUS - 
+MODUS drücken.
+• Die Taste GESCHWINDIGKEIT innerhalb von 20 s drücken.
+•
+
+===== PAGE 97 =====
+DEUTSCH
+98
+Hinzufügung einer oder mehrerer neuen Einheiten zu einem vorher bestehenden Mesh-Netzwerk
+1. Den Programmiermodus durch gleichzeitiges Drücken der Tasten GESCHWINDIGKEIT - MODUS - 
+FUNKTION aufrufen.
+2. Von einem beliebigen Netzwerkgerät aus alle Netzwerkkennungen (SSIDs) der einzelnen Geräte im 
+bestehenden Netzwerk rückstellen, indem nacheinander die Tasten MODUS - GESCHWINDIGKEIT - 
+FUNKTION - MODUS - GESCHWINDIGKEIT - FUNKTION und dann die MODUS-Taste gedrückt werden.
+3. Oder bei Geräten mit unbekannter SSID oder deren SSID Netzwerk-SSID abweicht, jedes einzelne Gerät 
+in den SLAVE-Modus setzen, indem nacheinander die Tasten MODUS - MODUS - GESCHWINDIGKEIT 
+- GESCHWINDIGKEIT - FUNKTION - FUNKTION und dann die Taste GESCHWINDIGKEIT gedrückt 
+werden. Dann an jedem Gerät die Standardkennung (SSID) einstellen, indem nacheinander die Tasten 
+MODUS - MODUS - GESCHWINDIGKEIT - GESCHWINDIGKEIT - MODUS - MODUS und dann die Taste 
+GESCHWINDIGKEIT gedrückt werden.
+4. Falls noch keine MASTER-Einheit festgelegt ist, muss als MASTER eine Netzeinheit bestimmt werden, 
+indem nacheinander die Tasten MODUS - MODUS - GESCHWINDIGKEIT - GESCHWINDIGKEIT - 
+FUNKTION - FUNKTION und dann die Taste MODUS gedrückt wird.
+5. Schließlich von der MASTER-Einheit die Kennung des eindeutigen Netzes (SSID) zuweisen, indem 
+nacheinander die Tasten MODUS - MODUS - GESCHWINDIGKEIT - GESCHWINDIGKEIT - MODUS - 
+MODUS und dann die Taste GESCHWINDIGKEIT gedrückt werden.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA BEISPIEL 1 BEISPIEL 2
+GERADE GERADE
+ETAGE 1
+ETAGE 2
+UNGERADE UNGERADE GERADE UNGERADE
+GERADE UNGERADE
+LED ABLUFT / AUTO 
+COMFORT
+LED ZULUFT / AUTO 
+HR%
+MODUSTASTEFUNKTIONSTASTE GESCHWINDIGKEITSTASTE
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Remote I/O
+Mit den potentialfreien Kontakten am Ferneingang 1 kann das verbundene Gerät abgesetzt gesteuert werden. 
+Wenn der Ferneingang aktiviert ist, ist die Tastatur am Gerät deaktiviert.
+9.2.1 Ferneingang 1:
+• Bei geschlossenem Kontakt am Eingang 1 arbeiten alle angeschlossenen Abluftgebläse mit maximaler 
+Geschwindigkeit.
+• Falls keine 20 s ab letztem Tastendruck vergangen sind:
+• Leuchtet die weiße LED ABLUFT auf.
+• Die weißen LED 1,2,3,4,5 leuchten.
+LED 
+RÜCKGEWINNUNG / 
+AUTO NIGHT
+
+===== PAGE 121 =====
+ESPAÑOL
+122
+de unidad (Master / Slave y pares / impares)
+Para configurar el equipo como Master de red «WiFi Mesh»:
+• Presionar simultáneamente los botones VELOCIDAD – MODO – FUNCIÓN.
+• Presionar en secuencia los botones MODO – MODO – VELOCIDAD – VELOCIDAD – FUNCIÓN – FUNCIÓN.
+• Presionar el botón MODO antes de 20 segundos.
+• Parpadearán brevemente todos los LED VELOCIDAD de 1 a 5 para indicar la correcta puesta a cero del 
+aparato como master.
+• Si no se presiona el botón MODO antes de 20 segundos el aparato regresará al funcionamiento normal sin 
+haber realizado ninguna modificación de las configuraciones.
+	a Nota: en una red específica, solo debe configurarse como MASTER una unidad. Las otras 
+unidades deben configurarse como SLAVE.
+Para configurar el aparato como Slave de red «WiFi Mesh»:
+• Presionar simultáneamente los botones VELOCIDAD – MODO – FUNCIÓN.
+• Presionar en secuencia los botones MODO – MODO – VELOCIDAD – VELOCIDAD – FUNCIÓN – FUNCIÓN.
+• Presionar el botón VELOCIDAD antes de 20 segundos.
+• Parpadearán brevemente todos los LED VELOCIDAD de 1 a 5 para indicar que ha tenido lugar la configuración 
+del aparato como slave.
+• Si no se presiona el botón VELOCIDAD antes de 20 segundos, el aparato regresará al funcionamiento normal 
+sin haber realizado ninguna modificación de las configuraciones.
+Para configurar el aparato como «Unidad Par»:
+• Presionar simultáneamente los botones VELOCIDAD – MODO – FUNCIÓN.
+• Presionar en secuencia los botones VELOCIDAD – VELOCIDAD – FUNCIÓN – FUNCIÓN – MODO – MODO.
+• Presionar el botón VELOCIDAD antes de 20 segundos.
+• Parpadearán brevemente todos los LED VELOCIDAD de 1 a 5 para indicar que ha tenido lugar la configuración 
+del aparato como unidad de número par.
+• Si no se presiona el botón VELOCIDAD antes de 20 segundos, el aparato regresará al funcionamiento normal 
+sin haber realizado ninguna modificación de las configuraciones.
+Per impostare la macchina come “Unità Dispari”:
+• Presionar simultáneamente los botones VELOCIDAD – MODO – FUNCIÓN.
+• Presionar en secuencia los botones VELOCIDAD – VELOCIDAD – FUNCIÓN – FUNCIÓN – MODO – MODO.
+• Presionar el botón FUNCIÓN antes de 20 segundos.
+• Parpadearán brevemente todos los LED VELOCIDAD de 1 a 5 para indicar que ha tenido lugar la configuración 
+del aparato como unidad de número impar.
+• Si no se presiona el botón FUNCIÓN antes de 20 segundos, el aparato regresará al funcionamiento normal 
+sin haber realizado ninguna modificación de las configuraciones.
+9.1  Red WiFi Mesh
+El módulo WiFi crea una red wifi mesh para sincronizar las unidades. La red mesh se identifica mediante un 
+SSID (Service Set Identifier), que será genérico de forma predeterminada durante la instalación y se convertirá 
+en único para cada red en particular al final de la instalación.
+Para configurar el SSID (Service Set Identifier) de la red WiFi mesh:
+	a De fábrica las máquinas están configuradas como SLAVE, por lo que es necesario configurar 
+una unidad como MASTER presionando secuenci
+
+===== PAGE 122 =====
+ESPAÑOL
+123
+	a Nota: El cambio del SSID de red predeterminado «VORTICE_HRW» a un SSID de red único es 
+obligatorio con el fin de evitar interferencias entre los diferentes dispositivos pertenecientes a 
+diferentes redes (por ejemplo, en el caso de dos estancias independientes separadas por una 
+pared, etc.).
+	a Nota: para ver los nombres de las redes asignadas, debe tener un teléfono inteligente o un 
+dispositivo para detectar la red.
+	a ATENCIÓN
+ - Para configurar el SSID en el caso de dos redes instaladas (por ejemplo, dos redes en dos plantas 
+diferentes) es necesario:
+1. Apagar las unidades que no formen parte de la red sobre las que se quiera intervenir (por ejemplo 
+las de la planta superior si queremos configurar la red en la planta inferior) para evitar que adopten 
+el mismo SSID.
+2. Posteriormente asignar la identificación de red única (SSID) de la unidad MASTER presionando 
+secuencialmente los botones MODO - MODO - VELOCIDAD -VELOCIDAD - MODO - MODO y 
+luego el botón VELOCIDAD.
+3. Para configurar otra red (en el ejemplo la planta superior), no es necesario apagar las unidades de 
+la otra red configurada dado que ya tienen un SSID único.
+Para restablecer el SSID de la red WiFi mesh (global / todas las unidades de la red):
+• Presionar simultáneamente los botones VELOCIDAD – MODO – FUNCIÓN.
+• Presionar secuencialmente los botones MODO - VELOCIDAD - FUNCIÓN - MODO - VELOCIDAD - FUNCIÓN.
+• Presionar el botón MODO antes de 20 segundos.
+• Parpadearán brevemente todos los LED de velocidad de 1 a 5 para indicar la ejecución del comando:
+establecido el SSID = VORTICE_HRW (predeterminado) PARA TODAS LAS UNIDADES DE LA RED.
+• Si no se presiona el botón MODO antes de 20 segundos, todos los LED de velocidad de 1 a 5 se iluminarán 
+durante 1 segundo sin parpadear para indicar que la máquina volverá al funcionamiento normal sin haber 
+restablecido el SSID de la red.
+Para restablecer el SSID de la red WiFi mesh (local / única unidad de la red):
+• Presionar simultáneamente los botones VELOCIDAD - MODO - FUNCIÓN en la unidad configurada como 
+SLAVE.
+• Presionar secuencialmente los botones  MODO - MODO - VELOCIDAD - VELOCIDAD - MODO – MODO.
+• Presionar el botón VELOCIDAD antes de 20 segundos.
+• Todos los LED de velocidad de 1 a 5 parpadearán brevemente para indicar que se ha configurado de nuevo 
+el SSID = VORTICE_HRW (predeterminado) SOLO PARA LA UNIDAD INDIVIDUAL.
+• Si no se presiona el botón VELOCIDAD antes de 20 segundos, todos los LED de velocidad de 1 a 5 se 
+iluminarán durante 1 segundo sin parpadear para indicar que la máquina volverá al funcionamiento normal 
+sin haber restablecido el SSID de la red.
+MAC Address y SSID
+La dirección MAC la asigna el fabricante del módulo WiFi y es única.
+Los últimos 4 dígitos hexadecimales de la dirección MAC (UAA = Unique Address Assignment) de la unidad 
+master se utilizan para generar el SSID único de la red:
+VOR_XXXXXXXX (p. ej. VOR_34F5E4E7)
+Cada dígito consta de dos caracteres hexadecimales que van de 0 a 255
+
+===== PAGE 123 =====
+ESPAÑOL
+124
+VELOCIDAD – MODO – MODO y después el botón VELOCIDAD.
+4. Si aún no se ha definido una unidad MASTER, se debe configurar como MASTER una unidad de red 
+presionando secuencialmente los botones MODO - MODO - VELOCIDAD - VELOCIDAD - FUNCIÓN - 
+FUNCIÓN y después la tecla MODO.
+5. Posteriormente asignar desde la unidad MASTER la identificación de red única (SSID) presionando 
+secuencialmente los botones MODO - MODO - VELOCIDAD -VELOCIDAD - MODO - MODO y después el 
+botón VELOCIDAD.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA EJEMPLO 1 EJEMPLO 2
+PARES PARES
+PLANTA 1
+PLANTA 2
+IMPARES IMPARES PARES IMPARES
+PARES IMPARES
+LED EXTRACCIÓN / 
+AUTO COMFORT
+LED INMISIÓN / 
+AUTO HR%
+BOTÓN 
+MODO
+BOTÓN 
+FUNCIÓN
+BOTÓN 
+VELOCIDAD
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Remote I/O
+Por medio de contactos libres de tensión en la entrada en remoto 1 es posible controlar a distancia el aparato 
+conectado. Si la entrada en remoto está activa, el teclado incorporado en el aparato está deshabilitado.
+9.2.1 Entrada en remoto 1:
+• Con contacto en entrada 1 cerrado todos los ventiladores conectados trabajan en extracción a máxima 
+velocidad.
+• Se no han transcurrido 20 segundos desde la última vez que se presionó el botón:
+• Se enciende el LED EXTRACCIÓN blanco.
+• Se encienden los LED 1, 2, 3, 4, 5 blancos.
+LED RECUPERACIÓN / 
+AUTO NIGHT
+
+===== PAGE 147 =====
+中文
+148
+能（功能键）键。
+• 20秒之内按下风速键
+• 所有风速指示灯由1至5短暂闪烁，则指示伺服机设置已完成。
+• 如果在20秒内未按下速度按钮（速度按钮），则说明设置未更改，机器返回了正常操作。
+将机器设置为“偶数单元”
+• 同时按下“风速 - 模式 - 功能”键。
+• 依次按下按键风速（风速键） - 风速（风速键） - 功能（功能键） - 功能（功能键） - 模式（ 模式键） 
+– 模式（ 模式键）。
+• 20秒之内按下风速键
+• 所有风速指示灯由1至5短暂闪烁，则指示偶数单元设置已完成。
+• 如果在20秒内未按下速度按钮（速度按钮），则说明设置未更改，机器返回了正常操作。
+将机器设置为“奇数单元”
+• 同时按下“风速 - 模式 - 功能”键。
+• 依次按下按键风速（风速键） - 风速（风速键） - 功能（功能键） - 功能（功能键） - 模式（ 模式键） 
+– 模式（ 模式键）。
+• 20秒之内按下功能（功能键）键。
+• 所有风速指示灯由1至5短暂闪烁，则指示奇数单元设置已完成。
+• 如果没有在20秒内按下功能（功能键）键，则设置未修改，机器返回正常运行状态。
+9.1  WiFi 组网
+WiFi模块会创建一个WiFi Mesh网络以使各个单元同步。Mesh网络由特定的SSID（服务集标识符）标识，在安装
+过程中默认情况下是通用的，在安装结束时对于每个特定的网络将变得唯一。
+设置WiFi Mesh网络的SSID（服务集标识符）的方式：
+	a 出厂设置情况下机器均被设为“伺服机”，因此需要将一个单元设为“主机”，可依次按下按钮“模
+式 - 模式 - 风速 - 风速 - 功能 - 功能”，然后点击按钮“模式”。
+• 在“主机”上同时按下“风速 - 模式 - 功能”键。
+• 依次按下按键“模式 - 模式 - 风速 - 风速 - 模式 – 模式”。
+• 20秒之内按下风速键
+• 所有风速指示灯由1至5短暂闪烁，表示已在每个单元上设置SSID =  VOR_XXXXXXXX 。
+• 如果没有在20秒内按下“速度”键，所有风速指示灯由1至5都会点亮1秒钟而不会闪烁，表示机器已返回到正
+常运行状态，而没有重置网络的SSID。
+	a 注：必须从“VORTICE_HRW”默认网络SSID切换到唯一网络SSID，这是为了避免属于不同网络的不同设
+备之间发生干扰（例如，通过一堵墙隔开的两个独立公寓）。
+	a 注意：如要查看分配的网络名称，必须用一台智能手机或设备来查看现有网络。
+	a 注意
+ - 如果安装了两个网络（例如在两个楼层有两个网络），为设置SSID，必须按照如下方式操作：
+1. 关闭不属于您要干预的网络的单元（例如楼上的单元，如果我们要设置楼下的网络的话），以防止
+它们采用相同的SSID。
+2. 然后从“主机”单元分配唯一的网络标识符（SSID），一次按下按钮“模式 - 模式 - 速度 - 速
+度 - 模式 - 模式”，然后按下“风速”键。
+3. 如要设置另一个网络（本例中即楼上的网络），无需关闭另一个网络的单元，因为另一个网络已经
+具有唯一的SSID。
+为重置WiFi Mesh网络的SSID（全局/网络的所有单元），按如下方式操作：
+• 同时按下“风速 - 模式 - 功能”键。
+• 依次按下“模式 - 风速 - 功能 - 模式 - 风速 - 功能”键。
+• 20秒之内按下“模式”键。
+• 所有风速指示灯由1至5短暂闪烁，则表示执行指令:
+给网络中的所有单元重新设置 SSID = VORTICE_HRW (默认 )。
+• 如果没有在20秒内按下“模式”键，所有风速指示灯由1至5都会点亮1秒钟而不会闪烁，表示机器已返回到正
+常运行状态，而没有重置网络的SSID。
+
+===== PAGE 148 =====
+中文
+149
+为重置WiFi Mesh网络的SSID（本地/网络的独立单元），按如下方式操作：
+• 在设置为“伺服机”的单元上同时按下“风速 - 模式 - 功能”键。
+• 依次按下按键“模式 - 模式 - 风速 - 风速 - 模式 – 模式”。
+• 20秒之内按下风速键
+• 所有风速指示灯由1至5短暂闪烁，表示仅在独立的单元上设置SSID = VORTICE_HRW（默认）
+• 如果没有在20秒内按下“速度”键，所有风速指示灯由1至5都会点亮1秒钟而不会闪烁，表示机器已返回到正
+常运行状态，而没有重置网络的SSID。
+MAC地址和SSID
+MAC地址由WiFi模块本身的制造商指定，并且是唯一的。
+使用主机单元MAC地址的最后4个十六进制数字（UAA=唯一地址分配）生成网络的唯一SSID：
+VOR_XXXXXXXX (例如 VOR_34F5E4E7)
+每个数字由两个十六进制字符组成，范围从0到255（0x00-0xFF）。
+而默认的SSID是VORTICE_HRW，默认密码=“12345678”，不能更改。
+向现有Mesh网络添加一个或多个新单元
+1. 同时按下“风速 - 模式 - 功能”键，以进入编程模式。
+2. 依次按下“模式 - 风速 - 功能 - 模式 - 风速 - 功能”键，然后按下“模式”键，可从网络上的任何一
+个单元重置现有网络中每个单元的所有网络标识符（SSID）。
+3. 或者当现有单元存在未知SSID或不同于网络的SSID时，可依次按下按键“模式 - 模式 - 风速 - 风速 - 功
+能 – 功能和风速”键，以将每个单元设为“伺服机”模式，然后依次按下按键“模式 - 模式 - 风速 - 
+风速 - 模式 – 模式和风速”键，可在每个单元上设置默认识别符（SSID）。
+4. 如果还没有设置“主机”单元，需依次拧下按键“模式 - 模式 - 风速 - 风速 - 功能 - 功能”，然后按
+下“模式”键，以将网络上的一个单元设置为“主机”。
+5. 最后从“主机”单元分配唯一的网络标识符（SSID），依次按下按钮“模式 - 模式 - 速度 - 速度 - 模
+式 - 模式”，然后按下“风速”键。
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA 例 1 例 2
+偶数 偶数
+楼 1
+楼 2
+奇数 奇数 偶数 奇数
+偶数 奇数
+指示灯 排风 / 舒适自动
+指示灯 进风 / 相对
+湿度自动
+模式键功能键 风速键
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 / 
+PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 远程控制 输入/输出
+通过远程接入口1的无源触点可以远距离操控连接的设备。如果远程接入口是激活状态，机器上的控制键则无法
+使用。
+9.2.1 远程接入口 1
+• 接入口1的触点闭合，所有连接风扇以最大风速排风。
+• 如果距离最后一次按键操作不超过20秒钟：
+• 排风指示灯亮起白灯。
+• 指示灯1，2，3，4，5亮起白灯。
+
+===== PAGE 172 =====
+SLOVENČINA
+173
+• Ak	nestlačíte	tlačidlo	REŽIM	do	20	sekúnd,	prístroj	sa	vráti	do	normálnej	prevádzky	bez	akejkoľvek	zmeny	
+nastavení.
+	a Poznámka:	v	konkrétnej	sieti	musí	byť	ako	MASTER	nastavená	iba	jedna	jednotka.	Ostatné	
+jednotky	musia	byť	nastavené	ako	SLAVE.
+Pokyny	na	nastavenie	prístroja	ako	Slave	v	sieti	„WiFi	Mesh“:
+• Stlačte	súčasne	tlačidlá	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+• Postupne	stlačte	tlačidlá	REŽIM	-	REŽIM	-	RÝCHLOSŤ	-	RÝCHLOSŤ	-	FUNKCIA	-	FUNKCIA.
+• Do	20	sekúnd	stlačte	tlačidlo	RÝCHLOSŤ.
+• Všetky	kontrolky	RÝCHLOSTI	od	1	do	5	krátko	bliknú,	čím	signalizujú	nastavenie	prístroja	ako	slave.
+• Ak	nestlačíte	tlačidlo	RÝCHLOSŤ	do	20	sekúnd,	prístroj	sa	vráti	do	normálnej	prevádzky	bez	akejkoľvek	
+zmeny	nastavení.
+Nastavenie	prístroja	ako	„párnej	jednotky“:
+• Stlačte	súčasne	tlačidlá	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+• Postupne	stlačte	tlačidlá	RÝCHLOSŤ	-	RÝCHLOSŤ	-	FUNKCIA	-	FUNKCIA	-	REŽIM	-	REŽIM.
+• Do	20	sekúnd	stlačte	tlačidlo	RÝCHLOSŤ.
+• Všetky	kontrolky	RÝCHLOSTI	od	1	do	5	krátko	bliknú,	čím	signalizujú	nastavenie	prístroja	ako	párnej	jednotky.
+• Ak	nestlačíte	tlačidlo	RÝCHLOSŤ	do	20	sekúnd,	prístroj	sa	vráti	do	normálnej	prevádzky	bez	akejkoľvek	
+zmeny	nastavení.
+Nastavenie	prístroja	ako	„nepárnej	jednotky“:
+• Stlačte	súčasne	tlačidlá	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+• Postupne	stlačte	tlačidlá	RÝCHLOSŤ	-	RÝCHLOSŤ	-	FUNKCIA	-	FUNKCIA	-	REŽIM	-	REŽIM.
+• Do	20	sekúnd	stlačte	tlačidlo	FUNKCIA.
+• Všetky	kontrolky	RÝCHLOSTI	od	1	do	5	krátko	bliknú,	čím	signalizujú	nastavenie	prístroja	ako	nepárnej	
+jednotky.
+• Ak	nestlačíte	tlačidlo	FUNKCIA	do	20	sekúnd,	prístroj	sa	vráti	do	normálnej	prevádzky	bez	akejkoľvek	zmeny	
+nastavení.
+9.1 	 WiFi	sieť	typu	Mesh
+Modul	WiFi	vytvorí	sieť	wifi	mesh	na	synchronizáciu	jednotiek.	Sieť	mesh	je	identifikovaná	konkrétnym	SSID	
+(Service	Set	Identifier),	ktorý	bude	predvolene	počas	inštalácie	všeobecný	a	na	konci	inštalácie	bude	pre	každú	
+konkrétnu	sieť	jedinečný.
+Postup	nastavenia	identifikátora	SSID	(Service	Set	Identifier)	siete	WiFi	mesh:
+	a Na	základe	výrobného	nastavenia	sú	prístroje	nastavené	ako	SLAVE,	preto	je	potrebné	jednu	
+jednotku	nastaviť	ako	MASTER	postupným	stláčaním	tlačidiel	REŽIM-	REŽIM-	RÝCHLOSŤ-	
+RÝCHLOSŤ	-	FUNKCIA	-	FUNKCIA	a	potom	tlačidla	REŽIM.
+• Stlačte	na	jednotke	MASTER	súčasne	tlačidlá	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+• Postupne	stlačte	tlačidlá	REŽIM	-	REŽIM	-	RÝCHLOSŤ	-	RÝCHLOSŤ	-		-	REŽIM	-	REŽIM.
+• Do	20	sekúnd	stlačte	tlačidlo	RÝCHLOSŤ.
+• Všetky	kontrolky	rýchlosti	1	až	5	krátko	bliknú,	čo	znamená,	že	na	KAŽDEJ	JEDNOTLIVEJ	JEDNOTKE	bol	
+nastavený	SSID	=	VOR_XXXXXXXX.
+• Ak	nestlačíte	tlačidlo	RÝCHLOSŤ	do	20	sekúnd,	všetky	kontrolky	rýchlosti	1	až	5	sa	na	1	sekundu	rozsvietia	
+bez	blikania,	čo	znamená,	že	sa	prístroj	vráti	do	normálnej	prevádzky	bez	resetovania	sieťového	SSID.
+	a Poznámka:	Prechod	z	predvoleného	sieťového	SSID	„VORTICE_HRW“	na	jedinečný	sieťový	
+SSID	je	povinný,	aby	sa	zabránilo	rušeniu	medzi	rôznymi	prístrojmi	patriacimi	do	rôznych	sietí	
+(napríklad	v	prípade	dvoch	nezáv
+
+===== PAGE 173 =====
+SLOVENČINA
+174
+poschodiach)	je	potrebné:
+1. Vypnite	jednotky,	ktoré	nie	sú	súčasťou	príslušnej	siete	(napríklad	jednotky	v	hornom	poschodí,	ak	
+chceme	nastaviť	sieť	v	dolnom	poschodí),	aby	ste	im	zabránili	v	získaní	rovnakého	SSID.
+2. Potom	z	jednotky	MASTER	priraďte	jedinečný	sieťový	identifikátor	(SSID)	postupným	stláčaním	
+tlačidiel	 REŽIM	 -	 REŽIM	-	 RÝCHLOSŤ	 -	 RÝCHLOSŤ-	 REŽIM	 -	 REŽIM	 a	 nakoniec	 tlačidla	
+RÝCHLOSŤ.
+3. Na	nastavenie	inej	siete	(v	príklade	v	hornom	poschodí)	nie	je	potrebné	vypínať	jednotky	druhej	
+nastavenej	siete,	pretože	už	majú	jedinečný	SSID.
+Pokyny	na	resetovanie	SSID	siete	WiFi	mesh	(celkovo	/	všetky	sieťové	jednotky):
+• Stlačte	súčasne	tlačidlá	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+• Postupne	stlačte	tlačidlá	REŽIM	-	RÝCHLOSŤ	-	FUNKCIA	-	REŽIM	-	RÝCHLOSŤ	-	FUNKCIA.
+• Do	20	sekúnd	stlačte	tlačidlo	REŽIM.
+• Všetky	kontrolky	rýchlosti	1	až	5	krátko	bliknú	na	signalizáciu	vykonania	príkazu:
+opätovne	nastavené	SSID	=	VORTICE_HRW	(predvoleného)	PRE	VŠETKY	jednotky	V	SIETI.
+• Ak	nestlačíte	tlačidlo	REŽIM	do	20	sekúnd,	všetky	kontrolky	rýchlosti	1	až	5	sa	na	1	sekundu	rozsvietia	bez	
+blikania,	čo	znamená,	že	sa	prístroj	vráti	do	normálnej	prevádzky	bez	resetovania	sieťového	SSID.
+Pokyny	na	resetovanie	SSID	siete	WiFi	mesh	(miestne	/	jedna	sieťová	jednotka):
+• Stlačte	na	jednotke	nastavenej	ako	SLAVE	súčasne	tlačidlá	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+• Postupne	stlačte	tlačidlá	REŽIM	-	REŽIM	-	RÝCHLOSŤ	-	RÝCHLOSŤ	-		-	REŽIM	-	REŽIM.
+• Do	20	sekúnd	stlačte	tlačidlo	RÝCHLOSŤ.
+• Všetky	kontrolky	rýchlosti	1	až	5	krátko	bliknú	na	signalizovanie	toho,	že	LEN	NA	JEDNEJ	JEDNOTKE bol 
+opätovne	nastavený	SSID	=	VORTICE-HRW	(predvolený).
+• Ak	nestlačíte	tlačidlo	RÝCHLOSŤ	do	20	sekúnd,	všetky	kontrolky	rýchlosti	1	až	5	sa	na	1	sekundu	rozsvietia	
+bez	blikania,	čo	znamená,	že	sa	prístroj	vráti	do	normálnej	prevádzky	bez	resetovania	sieťového	SSID.
+Adresa	MAC	a	SSID
+MAC	Address	je	pridelená	výrobcom	samotného	modulu	WiFi	a	je	jedinečná.
+Na	vygenerovanie	jedinečného	identifikátora	SSID	siete	sa	použijú	posledné	4	šestnástkové	číslice	adresy	MAC	
+(UAA	=	Unique	Address	Assignment)	jednotky	master:
+VOR_XXXXXXXX	(napr.	VOR_34F5E4E7)
+Každá	číslica	sa	skladá	z	dvoch	šestnástkových	znakov	v	rozsahu	od	0	do	255	(0x00-0xFF).
+Predvolený	SSID	je	VORTICE_HRW	s	predvoleným	heslom	=	„12345678“,	ktoré	nie	je	možné	zmeniť.
+Pridanie	jednej	alebo	viacerých	nových	jednotiek	do	stávajúcej	siete	mesh
+1. Prejdite	do	programovacieho	režimu	súčasným	stlačením	tlačidiel	RÝCHLOSŤ	-	REŽIM	-	FUNKCIA.
+2. Z	ktorejkoľvek	sieťovej	jednotky	resetujte	všetky	sieťové	identifikátory	(SSID)	každej	jednotky	v	stávajúcej	
+sieti	postupným	stlačením	tlačidiel	REŽIM	-	RÝCHLOSŤ	-	FUNKCIA	-	REŽIM	-	RÝCHLOSŤ	-	FUNKCIA	a	
+potom	tlačidla	REŽIM.
+3. Alebo	-	ak	existujú	jednotky	s	neznámymi	SSID	alebo	odlišné	od	sieťových	-	prepnite	každú	jednotku	do	
+režimu	SLAVE	postupným	stlačením	tlačidiel	REŽIM	-	REŽIM	-	RÝCHLOSŤ	-	RÝCHLOSŤ	-	FUNKCIA	-	
+FUNKCIA	-	a	potom	tlačidla	RÝCHLOSŤ;	následne	na	každej	j
+
+===== PAGE 174 =====
+SLOVENČINA
+175
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA PRÍKLAD	1 PRÍKLAD	2
+PÁRNY PÁRNY
+1.	POSCHODIE
+2.	POSCHODIE
+NEPÁRNY NEPÁRNY PÁRNY NEPÁRNY
+PÁRNY NEPÁRNY
+KONTROLKA	
+ODSÁVANIA	/	
+AUTOCOMFORT
+KONTROLKA	PRÍVODU	
+VZDUCHU
+TLAČIDLO	
+REŽIMU
+TLAČIDLO	
+FUNKCIE
+TLAČIDLO	
+RÝCHLOSTI
+LED	5	/	
+BOOST
+LED	4	/	HIGH	
+PERFORMANCE
+LED	3	
+/	PERFORMANCE
+LED	2	/
+QUIET
+LED	1	/
+NIGHT
+9.2 Vzdialené	I/O
+Pomocou	čistých	kontaktov	na	vzdialenom	vstupe	1	je	možné	diaľkovo	ovládať	pripojené	zariadenie.	Ak	je	
+diaľkový	vstup	aktívny,	klávesnica	na	stroji	je	deaktivovaná.
+9.2.1 Vzdialený	vstup	1:
+• Pomocou	čistých	kontaktov	na	vzdialenom	vstupe	1	je	možné	diaľkovo	ovládať	pripojené	zariadenie.	Ak	je	
+diaľkový	vstup	aktívny,	klávesnica	na	stroji	je	deaktivovaná.
+• Ak	od	stlačenia	posledného	tlačidla	neuplynulo	20	sekúnd:
+• Rozsvieti	sa	biela	kontrolka	ODSÁVANIA.
+• Rozsvietia	sa	biele	kontrolky	1,	2,	3,	4,	5.
+KONTROLKA	
+REKUPERÁCIE	/	AUTO	
+NIGHT
+
+===== PAGE 198 =====
+DANSK
+199
+	a Bemærk: for regelmæssig drift mellem flere apparater er det nødvendigt at indstille enhedstypen 
+(Master / Slave og lige /ulige)
+Sådan indstilles maskinen som Master for netværket “WiFi Mesh”:
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTION.
+• Tryk i rækkefølge på knapperne: TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - FUNKTION - 
+FUNKTION.
+• Tryk på tasten HASTIGHED inden 20 sekunder.
+• Alle lysdioderne for HASTIGHED fra 1 til 5 blinker kort for at angive, at maskinen er indstillet som Master.
+• Hvis der ikke trykkes på tasten TILSTAND inden for 20 sekunder, vender maskinen tilbage til normal drift uden 
+at ændre indstillingerne.
+	a Bemærk: i et specifikt netværk skal kun én enhed indstilles som MASTER. De andre enheder 
+skal indstilles som SLAVE.
+Sådan indstilles maskinen som Slave for netværket “WiFi Mesh”:
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTION.
+• Tryk i rækkefølge på knapperne: TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - FUNKTION - 
+FUNKTION.
+• Tryk på tasten HASTIGHED inden 20 sekunder.
+• Alle lysdioderne for HASTIGHED fra 1 til 5 blinker kort for at angive, at maskinen er indstillet som Slave.
+• Hvis der ikke trykkes på tasten HASTIGHED inden for 20 sekunder, vender maskinen tilbage til normal drift 
+uden at ændre indstillingerne.
+Sådan indstilles maskinen som “Lige enhed”:
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTION.
+• Tryk i rækkefølge på knapperne: HASTIGHED - HASTIGHED - FUNKTION - FUNKTION - TILSTAND - 
+TILSTAND.
+• Tryk på tasten HASTIGHED inden 20 sekunder.
+• Alle lysdioderne for HASTIGHED fra 1 til 5 blinker kort for at angive, at maskinen er indstillet som lige enhed.
+• Hvis der ikke trykkes på tasten HASTIGHED inden for 20 sekunder, vender maskinen tilbage til normal drift 
+uden at ændre indstillingerne.
+Sådan indstilles maskinen som “Ulige enhed”:
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTION.
+• Tryk i rækkefølge på knapperne: HASTIGHED - HASTIGHED - FUNKTION - FUNKTION - TILSTAND - 
+TILSTAND.
+• Tryk på tasten FUNKTION inden 20 sekunder.
+• Tryk i rækkefølge på knapperne: HASTIGHED - HASTIGHED - FUNKTION - FUNKTION - TILSTAND - 
+TILSTAND.
+• Hvis der ikke trykkes på tasten FUNKTION inden for 20 sekunder, vender maskinen tilbage til normal drift 
+uden at ændre indstillingerne.
+9.1  WiFi Mesh
+WiFi-modulet opretter et WiFi mesh-netværk for at synkronisere enhederne. Mesh-netværket identificeres af en 
+bestemt SSID (Service Set Identifier), som som standard er generisk under installationen og bliver unikt for hvert 
+bestemt netværk i slutningen af installationen.
+Sådan indstilles SSID (Service Set Identifier) for netværket WiFi mesh:
+	a Fra fabriksindstillingen er maskinerne indstillet som SLAVE, det er derfor nødvendigt at 
+indstille en enhed som MASTER ved at trykke i rækkefølge på knapperne TILSTAND - TILSTAND 
+- HASTIGHED - HASTIGHED - FUNKTION – FUNKTION og til sidst på tasten TILSTAND.
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTI
+
+===== PAGE 199 =====
+DANSK
+200
+• Hvis der ikke trykkes på tasten HASTIGHED inden for 20 sekunder, lyser alle lysdioderne for hastighed fra 1 til 
+5 i 1 sekund uden at blinke for at angive, at maskinen vender tilbage til normal drift uden at nulstille netværkets 
+SSID.
+	a Bemærk: Skift fra SSID for standardnetværket “VORTICE_HRW” til en SSID for unikt netværk 
+er obligatorisk for at undgå interferens mellem forskellige enheder, der hører til forskellige 
+netværk (for eksempel i tilfælde af to separate lejligheder, der er adskilt af en væg osv...).
+	a Bemærk: For at se navnene på de tildelte netværk skal du have en smartphone eller en enhed 
+ved hånden for at finde netværket.
+	a PAS PÅ
+ - For at indstille SSID i tilfælde af to installerede netværk (for eksempel to netværk på to forskellige 
+etager) er det nødvendigt:
+1. at slukke for de enheder, der ikke er en del af netværket, som du vil gribe ind på (for eksempel 
+enheder på øverste etage, hvis du vil indstille netværket på nederste etage) for at forhindre at 
+samme SSID tildeles.
+2. Tildel derefter den unikke netværksidentifikator (SSID) fra MASTER-enheden ved at trykke i 
+rækkefølge på knapperne TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - TILSTAND – 
+TILSTAND og til sidst på tasten HASTIGHED.
+3. For at oprette et andet netværk (i eksemplet øverste etage) er det ikke nødvendigt at slå enhederne 
+for det andet indstillede netværk fra, da sidstnævnte allerede har en unik SSID.
+Sådan nulstilles SSID for WiFi mesh-netværket (globalt / alle netværkets enheder):
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTION.
+• Tryk i rækkefølge på knapperne: TILSTAND - HASTIGHED - FUNKTION - TILSTAND - HASTIGHED - 
+FUNKTION.
+• Tryk på tasten HASTIGHED inden 20 sekunder.
+• Alle lysdioderne for hastighed fra 1 til 5 blinker kort for at angive, at kommandoen er udført:
+genindstilling af SSID = VORTICE_HRW (standard) FOR ALLE NETVÆRKETS ENHEDER.
+• Hvis der ikke trykkes på tasten TILSTAND inden for 20 sekunder, lyser alle lysdioderne for hastighed fra 1 til 5 
+i 1 sekund uden at blinke for at angive, at maskinen vender tilbage til normal drift uden at nulstille netværkets 
+SSID.
+Sådan nulstilles SSID for WiFi mesh-netværket (lokalt / enkelt enhed til netværket):
+• Tryk samtidigt på knapperne HASTIGHED - TILSTAND - FUNKTION på enheden, der er indstillet som SLAVE.
+• Tryk i rækkefølge på knapperne: TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - TILSTAND - 
+TILSTAND.
+• Tryk på tasten HASTIGHED inden 20 sekunder.
+• Alle hastigheds-LED’er 1 til 5 vil blinke kort for at angive, at VORTICE_HRW (standard) er blevet nulstillet 
+KUN FOR DEN ENKELTE ENHED.
+• Hvis der ikke trykkes på tasten HASTIGHED inden for 20 sekunder, lyser alle lysdioderne for hastighed fra 1 til 
+5 i 1 sekund uden at blinke for at angive, at maskinen vender tilbage til normal drift uden at nulstille netværkets 
+SSID.
+MAC-adresse og SSID
+MAC-adressen tildeles af fabrikanten af selve WiFi-modulet og er unik.
+De sidste 4 hexadecimale cifre i MAC-adressen (UAA = Unique
+
+===== PAGE 200 =====
+DANSK
+201
+enhed i SLAVE-tilstand ved at trykke i rækkefølge på TILSTAND - TILSTAND - HASTIGHED - HASTIGHED 
+- FUNKTION – funktion og så på tasten HASTIGHED, og derefter indstille standardidentifikatoren (SSID) 
+ved at trykke i rækkefølge på knapperne TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - TILSTAND 
+- TILSTAND og så på tasten HASTIGHED.
+4. Hvis en MASTER-enhed endnu ikke er defineret, skal en netværksenhed indstilles som MASTER ved at 
+trykke i rækkefølge på knapperne TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - FUNKTION - 
+FUNKTION og til sidst på tasten TILSTAND.
+5. Tildel til sidst den unikke netværksidentifikator (SSID) fra MASTER-enheden ved at trykke i rækkefølge på 
+knapperne TILSTAND - TILSTAND - HASTIGHED - HASTIGHED - TILSTAND – TILSTAND og til sidst på 
+tasten HASTIGHED.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA
+EKSEMPEL 1 EKSEMPEL 2
+LIGE LIGE
+ETAGE 1
+ETAGE 2
+ULIGE ULIGE LIGE ULIGE
+LIGE ULIGE
+LYSDIODE UDVINDING 
+/ AUTOCOMFORT
+LYSDIODE TILFØRSEL / 
+AUTO HR%
+KNAP TIL 
+TILSTAND
+KNAP TIL 
+FUNKTION
+KNAP TIL 
+HASTIGHED
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Remote I/O
+Den tilsluttede enhed kan fjernstyres ved hjælp af rene kontakter på fjernindgang 1. Hvis fjernindgangen er aktiv, 
+er tastaturet på maskinen deaktiveret.
+9.2.1 Fjernindgang 1:
+• Med kontakt i indgang 1 lukket er alle tilsluttede blæsere indstillet til udvinding ved maksimal hastighed.
+• Hvis der ikke er gået 20 sekunder siden sidste tast blev trykket:
+• Den hvide lysdiode for UDVINDING tænder.
+• De hvide lysdioder 1, 2, 3, 4, 5 tænder.
+LYSDIODE 
+GENVINDING / AUTO 
+NIGHT
+
+===== PAGE 224 =====
+SUOMI
+225
+• Kaikki nopeuden LED–valot 1–5 ilmoittavat vilkkumalla lyhyesti, että laite on asetettu Master–yksiköksi.
+• Jos MODE–painiketta ei paineta 20 sekuntiin, laite palaa normaaliin toimintaan ilman, että asetukset muuttuvat.
+	a HUOMAA: Vain yhden yksikön saa määrittää MASTER-tyypiksi tietyssä verkossa. Muut yksiköt 
+on määritettävä SLAVE-tyypiksi.
+Laitteen asettaminen WiFi Mesh Slave -tyypiksi:
+• Paina samanaikaisesti SPEED - MODE - FUNCTION -painikkeita.
+• Paina peräkkäin seuraavia painikkeita: Mode – Mode – Speed – Speed – Function – Function.
+• Paina SPEED-painiketta 20 sekunnin kuluessa.
+• Kaikki nopeuden LED–valot 1–5 ilmoittavat vilkkumalla lyhyesti, että laite on asetettu Slave–tyypiksi.
+• Jos SPEED–painiketta ei paineta 20 sekuntiin, laite palaa normaaliin toimintaan ilman, että asetukset 
+muuttuvat.
+Laitteen määrittäminen Even-yksiköksi:
+• Paina samanaikaisesti SPEED - MODE - FUNCTION -painikkeita.
+• Paina peräkkäin painikkeita Speed – Speed – Function – Function – Mode – Mode
+• Paina SPEED-painiketta 20 sekunnin kuluessa.
+• Kaikki nopeuden LED–valot 1–5 ilmoittavat vilkkumalla lyhyesti, että laite on määritetty parillisesti numeroiduksi 
+even-yksiköksi.
+• Jos SPEED–painiketta ei paineta 20 sekuntiin, laite palaa normaaliin toimintaan ilman, että asetukset 
+muuttuvat.
+Laitteen määrittäminen Odd-yksiköksi:
+• Paina samanaikaisesti SPEED - MODE - FUNCTION -painikkeita.
+• Paina peräkkäin painikkeita Speed – Speed – Function – Function – Mode – Mode
+• Paina FUNCTION-painiketta 20 sekunnin kuluessa.
+• Kaikki nopeuden LED–valot 1–5 ilmoittavat vilkkumalla lyhyesti, että laite on asetettu parittomasti numeroiduksi 
+odd-yksiköksi.
+• Jos Function–painiketta ei paineta 20 sekuntiin, laite palaa normaaliin toimintaan ilman, että asetukset 
+muuttuvat.
+9.1  WiFi Mesh
+WiFi–moduuli luo mesh wifi –verkon uksiköiden synkronointia varten. Tietty SSID (Service Set Identifier) 
+tunnistaa mesh-verkon, joka on oletusarvoisesti yleinen asennuksen aikana ja josta tulee yksilöllinen kullekin 
+tietylle verkolle, kun asennus on valmis.
+WiFi mesh -verkon SSID (Service Set Identifier) -tunnisteen asettaminen:
+	a Tehdasasetuksena koneet on asetettu oletusarvoisesti SLAVE-tyypiksi. Yksikkö on sen 
+vuoksi asetettava MASTER-tyypiksi painamalla MODE - MODE - SPEED- SPEED- FUNCTION – 
+FUNCTION -painikkeita peräkkäin ja sen jälkeen MODE-painiketta.
+• Paina samanaikaisesti MASTER–yksiköstä painikkeita SPEED – MODE – FUNCTION.
+• Paina peräkkäin painikkeita MODE – MODE – SPEED – SPEED – MODE – MODE.
+• Paina SPEED-painiketta 20 sekunnin kuluessa.
+• Kaikki nopeuden LED–valot 1–5 osoittavat vilkkumalla lyhyesti, että SSID = VOR_XXXXXXXX on asetettu 
+JOKAISEEN YKSITTÄISEEN YKSIKKÖÖN VERKOSSA.
+• Jos SPEED–painiketta ei paineta 20 sekuntiin, laite palaa normaaliin toimintaan ilman, että asetukset 
+muuttuvat.
+	a HUOMAA: Laitteen muuttaminen SSID “VORTICE_HRW” -oletusverkosta yksilölliseksi SSID-
+verkoksi on pakollinen, jotta estetään eri verkkoihin kuuluvien eri laitteiden väli
+
+===== PAGE 225 =====
+SUOMI
+226
+	a HUOMIO
+ - HUOMAA: Kun haluat määrittää SSID-tunnuksen tapauksessa, jossa on kaksi asennettua verkkoa 
+(esimerkiksi kaksi verkkoa kahdessa eri kerroksessa), noudata seuraavia vaiheita:
+1. Sammuta yksiköt, jotka eivät kuulu verkkoon, jossa haluat toimia (esimerkiksi ylemmässä 
+kerroksessa sijaitsevat yksiköt, jos haluat määrittää verkon alempaan kerrokseen), jotta estetään 
+niiden määrittyminen samaan SSID-tunnukseen.
+2. Määritä seuraavaksi MASTER-yksiköstä yksilöllinen verkkotunniste (SSID) painamalla MODE - 
+MODE - SPEED - SPEED - MODE – MODE -painikkeita peräkkäin ja sen jälkeen SPEED- painiketta.
+3. Kun haluat asettaa toisen verkon (esimerkiksi ylempään kerrokseen), toisen määritetyn verkon 
+yksiköitä ei tarvitse sammuttaa, koska niillä on jo yksilöllinen SSID.
+Mesh WiFi -verkon (yleinen / kaikki verkkoyksiköt) SSID-tunnisteen nollaus:
+• Paina samanaikaisesti SPEED - MODE - FUNCTION -painikkeita.
+• Paina peräkkäin MODE – SPEED – FUNCTION – MODE – SPEED– FUNCTION –painikkeita.
+• Paina MODE-painiketta 20 sekunnin kuluessa.
+• Kaikki nopeuden LED–valot 1–5 ilmoittavat välähtämällä lyhyesti, että komento on suoritettu:
+– Nollaa KAIKKIEN VERKON YKSIKÖIDEN SSID = VORTICE_HRW (oletus).
+• Jos MODE–painiketta ei paineta 20 sekuntiin, kaikki nopeuden LED–valot 1–5 syttyvät 1 sekunniksi 
+välähtämättä, mikä osoittaa, että laite palaa normaaliin toimintaan ilman, että verkon SSID nollataan.
+WiFi mesh -verkon (paikallinen / yksi yksikkö verkossa) SSID:n nollaus:
+• Paina samanaikaisesti SLAVE–tyypiksi määritettyjä SPEED – MODE – FUNCTION –painikkeita.
+• Paina peräkkäin painikkeita MODE – MODE – SPEED – SPEED – MODE – MODE.
+• Paina SPEED-painiketta 20 sekunnin kuluessa.
+• Kaikki SPEED–LED–valot 1–5 ilmoittavat vilkkumalla lyhyesti, että SSID = VORTICE_HRW (oletus) on 
+nollattu VAIN YHDELLE YKSIKÖLLE.
+• Jos SPEED–painiketta ei paineta 20 sekuntiin, laite palaa normaaliin toimintaan ilman, että asetukset 
+muuttuvat.
+MAC-osoite ja SSID
+WiFi–moduulin valmistaja on määrittänyt MAC–osoitteen itse, ja se on yksilöllinen.
+Master–yksikön MAC–osoitteen (UAA = Unique Address Assignment) neljää viimeistä heksadesimaalinumeroa 
+käytetään verkon yksilöllisen SSID:n luomiseen:
+VOR_XXXXXXXX (eli VOR_34F5E4E7).
+Jokainen numero koostuu kahdesta heksamerkistä väliltä 0–255 (0x00–0xFF).
+Oletus–SSID on sen sijaan VORTICE_HRW oletusarvoisella salasanalla = 12345678, jota ei voi muuttaa.
+Yhden tai useamman yksikön lisääminen valmiiseen mesh-verkkoon
+1. Siirry ohjelmointitilaan painamalla samanaikaisesti SPEED - MODE - FUNCTION -painikkeita.
+2. Nollaa mistä tahansa kyseisen verkon yksiköstä olemassa olevan verkon kunkin yksikön kaikki 
+verkkotunnisteet (SSID) painamalla peräkkäin MODE – SPEED – FUNCTION – MODE – SPEED – 
+FUNCTION –painikkeita ja sen jälkeen MODE–painiketta.
+3. Tai, jos joillakin yksiköillä on tuntematon SSID tai ne ovat erilaisia kuin verkon SSID, aseta kukin yksikkö 
+SLAVE–tilaan painamalla peräkäin MODE – MODE – SPEED – SPEED – FUNCTION– FUNCTION –
+pain
+
+===== PAGE 226 =====
+SUOMI
+227
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA EXAMPLE 1 EXAMPLE 2
+EVEN EVEN
+FLOOR 1
+FLOOR 2
+ODD ODD EVEN ODD
+EVEN ODD
+LED EXTRACTION / 
+AUTO COMFORT
+LED INTAKE / AUTO 
+HR%
+MODE 
+BUTTON
+FUNCTION 
+BUTTON
+SPEED 
+BUTTON
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+LED 2 /
+QUIET
+LED 1 /
+NIGHT
+9.2 Kauko-I/O
+Yhdistettyä laitetta voidaan ohjata kauko–ohjauksella puhtaiden koskettimien ja kaukosyötön 1 kautta. Jos 
+kaukosyöttö on aktiivinen, koneen näppäimistö ei ole käytössä.
+9.2.1 Kaukosyöttö - 1:
+• Kun syötön kosketin 1 on suljettu, kaikki kytketyt puhaltimet toimivat poistossa enimmäisnopeudella.
+• Jos edellisestä painikkeen painamisesta ei ole kulunut 20 sekuntia:
+• Valkoinen EXTRACTION-LED-valo syttyy.
+• Valkoiset LED–valot 1, 2, 3, 4, 5 syttyvät.
+LED RECOVERY / 
+AUTO NIGHT
+
+===== PAGE 250 =====
+POLSKI
+251
+• Nacisnąć	kolejno	przyciski	TRYB	-	TRYB	-	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	FUNKCJA	–	FUNKCJA.
+• Nacisnąć	przycisk	TRYB	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diody	LED	PRĘDKOŚCI	od	1	do	5,	wskazując,	że	maszyna	została	ustawiona	
+jako	Master.
+• Jeżeli	przycisk	TRYB	nie	zostanie	naciśnięty	w	ciągu	20	sekund,	maszyna	powróci	do	normalnego	działania,	
+bez	wprowadzania	żadnych	zmian	w	ustawieniach.
+	a Uwaga: w określonej sieci tylko jedna jednostka musi być ustawiona jako MASTER. Pozostałe 
+jednostki muszą być ustawione jako SLAVE.
+Aby ustawić maszynę jako Slave sieci “WiFi Mesh”:
+• Nacisnąć	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA.
+• Nacisnąć	kolejno	przyciski	TRYB	-	TRYB	-	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	FUNKCJA	–	FUNKCJA.
+• Nacisnąć	przycisk	PRĘDKOŚĆ	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diody	LED	PRĘDKOŚCI	od	1	do	5,	wskazując,	że	maszyna	została	ustawiona	
+jako	Slave.
+• Jeżeli	przycisk	PRĘDKOŚĆ	nie	zostanie	naciśnięty	w	ciągu	20	sekund,	maszyna	powróci	do	normalnego	
+działania,	bez	wprowadzania	żadnych	zmian	w	ustawieniach.
+Aby ustawić maszynę jako “Jednostkę parzystą”:
+• Nacisnąć	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA.
+• Nacisnąć	kolejno	przyciski	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	FUNKCJA	–	FUNKCJA	-	TRYB	-	TRYB.
+• Nacisnąć	przycisk	PRĘDKOŚĆ	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diody	LED	PRĘDKOŚCI	od	1	do	5,	wskazując,	że	maszyna	została	ustawiona	
+jako	jednostka	z	numerem	parzystym.
+• Jeżeli	przycisk	PRĘDKOŚĆ	nie	zostanie	naciśnięty	w	ciągu	20	sekund,	maszyna	powróci	do	normalnego	
+działania,	bez	wprowadzania	żadnych	zmian	w	ustawieniach.
+Aby ustawić maszynę jako “Jednostkę nieparzystą”:
+• Nacisnąć	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA.
+• Nacisnąć	kolejno	przyciski	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	FUNKCJA	–	FUNKCJA	-	TRYB	-	TRYB.
+• Nacisnąć	przycisk	FUNKCJA	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diody	LED	PRĘDKOŚCI	od	1	do	5,	wskazując,	że	maszyna	została	ustawiona	
+jako	jednostka	z	numerem	nieparzystym.
+• Jeżeli	przycisk	FUNKCJA	nie	zostanie	naciśnięty	w	ciągu	20	sekund,	maszyna	powróci	do	normalnego	
+działania,	bez	wprowadzania	żadnych	zmian	w	ustawieniach.
+9.1  WiFi Mesh
+Moduł	WiFi	tworzy	sieć	wifi	mesh,	w	celu	synchronizacji	jednostek.	Sieć	mesh	jest	identyfikowana	przez	
+określony	identyfikator	SSID	(Service	Set	Identifier),	który	będzie	domyślnie	ogólny	podczas	instalacji	i	stanie	
+się	unikalny	dla	każdej	konkretnej	sieci	po	zakończeniu	instalacji.
+Aby ustawić SSID (Service Set Identifier) sieci WiFi mesh:
+	a Zgodnie z ustawieniami fabrycznymi, maszyny są ustawione jako SLAVE, dlatego konieczne 
+jest ustawienie jednej jednostki jako MASTER, poprzez kolejne naciśnięcie przycisków TRYB - 
+TRYB - PRĘDKOŚĆ - PRĘDKOŚĆ - FUNKCJA – FUNKCJA, a następnie przycisku TRYB.
+• Nacisnąć	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA	na	jednostce	MASTER.
+• Nacisnąć	kolejno	przyciski	TRYB	-	TRYB	-	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	TRYB	–	TRYB.
+• Nacisnąć	przycisk	PRĘDKOŚĆ	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diod
+
+===== PAGE 251 =====
+POLSKI
+252
+sieci (np. w przypadku dwóch niezależnych mieszkań oddzielonych ścianą itp.).
+	a Uwaga: aby wyświetlić nazwy przypisanych sieci, należy mieć pod ręką smartfon lub urządzenie 
+do wykrywania sieci.
+	a UWAGA
+ - Aby	ustawić	SSID	w	przypadku	dwóch	zainstalowanych	sieci	(np.	dwóch	sieci	na	dwóch	różnych	
+piętrach),	należy:
+1. Wyłączyć	jednostki,	które	nie	są	częścią	sieci,	w	której	zamierzane	jest	przeprowadzenie	interwencji	
+(np.	jednostki	na	wyższym	piętrze,	jeżeli	zamierzane	jest	przeprowadzenie	konfiguracji	sieci	na	
+niższym	piętrze),	aby	zapobiec	nadaniu	im	tego	samego	SSID.
+2. Następnie	przypisać	unikalny	identyfikator	sieci	(SSID)	z	urządzenia	MASTER,	naciskając	kolejno	
+przyciski	TRYB	-	TRYB	-	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	TRYB	–	TRYB,	a	następnie	przycisk	
+PRĘDKOŚĆ.
+3. Aby	skonfigurować	inną	sieć	(przykładowo	na	wyższym	piętrze),	nie	jest	konieczne	wyłączanie	
+jednostek	innej	skonfigurowanej	sieci,	ponieważ	posiadają	już	one	unikalny	identyfikator	SSID.
+Aby zresetować SSID sieci WiFi mesh (globalny / wszystkich jednostek sieci):
+• Nacisnąć	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA.
+• Nacisnąć	kolejno	przyciski	TRYB	-	PRĘDKOŚĆ	-	FUNKCJA	-	TRYB	-	PRĘDKOŚĆ	-	FUNKCJA.
+• Nacisnąć	przycisk	TRYB	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diody	LED	prędkości	od	1	do	5,	wskazując	wykonanie	polecenia
+-	zresetowano	SSID = VORTICE_HRW	(domyślnie	)	DLA WSZYSTKICH JEDNOSTEK SIECI.
+• Jeżeli	przycisk	TRYB	nie	zostanie	naciśnięty	w	ciągu	20	sekund,	wszystkie	diody	LED	prędkości	od	1	do	
+5	zaświecą	się	na	1	sekundę	bez	migania,	wskazując,	że	maszyna	powróci	do	normalnego	działania	bez	
+resetowania	identyfikatora	SSID	sieci.
+Aby zresetować SSID sieci WiFi mesh (lokalny / pojedynczej jednostki sieci):
+• Nacisnąć	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA	na	jednostce	ustawionej	jako	SLAVE.
+• Nacisnąć	kolejno	przyciski	TRYB	-	TRYB	-	PRĘDKOŚĆ	-	PRĘDKOŚĆ	-	TRYB	–	TRYB.
+• Nacisnąć	przycisk	PRĘDKOŚĆ	w	ciągu	20	sekund.
+• Będą	krótko	migać	wszystkie	diody	LED	prędkości	od	1	do	5	wskazując,	że	został	ponownie	ustawiony	SSID	
+=	VORTICE_HRW (domyślny)	TYLKO DLA POJEDYNCZEJ JEDNOSTKI.
+• Jeżeli	przycisk	PRĘDKOŚĆ	nie	zostanie	naciśnięty	w	ciągu	20	sekund,	wszystkie	diody	LED	prędkości	od	1	
+do	5	zaświecą	się	na	1	sekundę	bez	migania,	wskazując,	że	maszyna	powróci	do	normalnego	działania	bez	
+resetowania	identyfikatora	SSID	sieci.
+MAC Address i SSID
+Adres	MAC	jest	przypisywany	przez	producenta	modułu	WiFi	i	jest	unikalny.
+Ostatnie	4	cyfry	szesnastkowe	adresu	MAC	(UAA	=	Unique	Address	Assignment)	jednostki	master	są	używane	
+do	wygenerowania	unikalnego	identyfikatora	SSID	sieci:
+VOR_XXXXXXXX	(np.	VOR_34F5E4E7)
+Każda	cyfra	składa	się	z	dwóch	znaków	szesnastkowych	w	zakresie	od	0	do	255	(0x00-0xFF).
+Domyślny	SSID	to	natomiast	VORTICE_HRW	z	domyślnym	hasłem	=	“12345678”,	którego	nie	można	zmienić.
+Dodanie jednej lub kilku nowych jednostek do istniejącej sieci mesh
+1. Wejść	do	trybu	programowania,	naciskając	jednocześnie	przyciski	PRĘDKOŚĆ	-	TRYB	-	FUNKCJA.
+2.
+
+===== PAGE 252 =====
+POLSKI
+253
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1’÷2’
+1’÷2’
+SSID = VOR_2
+1’÷2’1’÷2’
+1’÷2’1’÷2’
+AB A B AB
+1’÷2’
+SSID = VOR_1
+SSID = VOR_1
+1’÷2’
+A B AB
+AB
+ABBA PRZYKŁAD 1 PRZYKŁAD 2
+PARZYSTY PARZYSTY
+PIANO 1
+PIANO 2
+NIEPARZYSTY NIEPARZYSTY PARZYSTY NIEPARZYSTY
+PARZYSTY NIEPARZYSTY
+DIODA LED WYWIEWU 
+/ AUTO COMFORT
+DIODA LED NAWIEWU / 
+AUTO HR%
+PRZYCISK 
+TRYBU
+PRZYCISK 
+FUNKCYJNY
+PRZYCISK 
+PRĘDKOŚCI
+LED 5 / 
+BOOST
+LED 4 / HIGH 
+PERFORMANCE
+LED 3 
+/ PERFORMANCE
+DIODA 
+LED 2 /
+QUIET
+DIODA 
+LED 1 /
+NIGHT
+9.2 Remote I/O
+Za	pomocą	styków	bezpotencjałowych	na	wejściu	zdalnym	1	można	zdalnie	sterować	podłączonym	urządzeniem.	
+Jeżeli	wejście	zdalne	jest	aktywne,	klawiatura	obecna	na	maszynie	jest	wyłączona.
+9.2.1 Wejście zdalne 1:
+• Gdy	 styk	 wejściowy	 1	 jest	 zamknięty,	wszystkie	 podłączone	 wentylatory	 pracują	 w	 trybie	 wywiewu	 z	
+maksymalną	prędkością.
+• Jeżeli	od	ostatniego	naciśnięcia	przycisku	nie	upłynęło	20	sekund:
+• Zapala	się	biała	dioda	LED	WYWIEWU.
+• Zapalają	się	białe	diody	LED	1,2,3,4,5.
+DIODA LED ODZYSKU 
+/ AUTO NIGHT
