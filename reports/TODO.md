@@ -1,0 +1,24 @@
+# TODO — VORTICE VORT HRW 30 MONO EVO HCS WiFi (12443)
+
+- [ ] Phase 1: fresh web research (docs, GitHub, forums, app)
+- [ ] Phase 2: inspect Windows environment (user, adapters, tools)
+- [ ] Phase 3: enumerate all VORTICE_HRW BSSIDs (netsh wlan show networks mode=bssid)
+- [ ] Phase 3b: OUI lookup for every BSSID
+- [ ] Phase 4: investigate password failure (duplicate SSID? wrong BSSID? security mismatch?)
+- [ ] Phase 5: WLAN report + Event Viewer forensics
+- [ ] Phase 6: delete stale Windows profile, rebuild with documented creds, attempt association
+- [ ] Phase 7: passive 802.11 analysis (beacons, IEs, vendor OUI)
+- [ ] Phase 8: determine whether IP exists (ipconfig, ARP, DHCP)
+- [ ] Phase 9: IP discovery on confirmed Vortice subnet only
+- [ ] Phase 10: traffic capture experiments (TEST 00-15)
+- [ ] Phase 11: differential packet analysis
+- [ ] Phase 12: identify communication purpose
+- [ ] Phase 13: MASTER/SLAVE analysis
+- [ ] Phase 14: chipset/module identification
+- [ ] Phase 15: mobile app reverse engineering
+- [ ] Phase 16: related models
+- [ ] Phase 17: protocol specification (analysis/PROTOCOL.md)
+- [ ] Phase 18: Python PoC client
+- [ ] Phase 19: Home Assistant integration
+- [ ] Phase 20: HA testing
+- [ ] Phase 21: FINAL_REPORT.md
