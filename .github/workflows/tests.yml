@@ -1,0 +1,25 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Test del pannello contro il simulatore
+        run: python scripts/vortice_dashboard/test_dashboard.py
+      - name: La demo si costruisce
+        run: python scripts/build_demo.py _site && test -f _site/demo.js
+      - name: Sintassi JavaScript
+        run: |
+          for f in scripts/vortice_dashboard/static/*.js; do node --check "$f"; done
